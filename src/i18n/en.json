@@ -116,7 +116,28 @@
     ],
     "viewAllSolutions": "See all solutions",
     "impactCta": "See our impact",
-    "caseStudiesCta": "See all case studies"
+    "caseStudiesCta": "See all case studies",
+    "missionHighlight": "Our mission",
+    "missionTitle": "Democratizing trade finance and insurance for the smallholders who power our food systems",
+    "missionBody": "PasarMIKRO is an Indonesian agri-fintech platform that digitizes trade and finance between smallholder farmers and verified buyers, building the infrastructure for inclusive agricultural markets. Our own teams run every layer: product, engineering, field operations, risk and trade finance.",
+    "missionPillars": [
+      {
+        "title": "KYC and onboarding",
+        "body": "Farmer identity checks and farm plot registration."
+      },
+      {
+        "title": "Digital transactions",
+        "body": "Trade managed end to end between farmers and verified buyers."
+      },
+      {
+        "title": "Embedded finance and insurance",
+        "body": "Insurance for farmers, and trade credit for selected traders and cooperatives."
+      },
+      {
+        "title": "Traceable value chains",
+        "body": "Crop-to-buyer traceability across commodities."
+      }
+    ]
   },
   "about": {
     "title": "About us",

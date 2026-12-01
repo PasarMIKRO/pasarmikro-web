@@ -116,7 +116,28 @@
     ],
     "viewAllSolutions": "Lihat semua solusi",
     "impactCta": "Lihat dampak kami",
-    "caseStudiesCta": "Lihat semua studi kasus"
+    "caseStudiesCta": "Lihat semua studi kasus",
+    "missionHighlight": "Misi kami",
+    "missionTitle": "Membuka akses pembiayaan dagang dan asuransi bagi petani kecil yang menopang sistem pangan kita",
+    "missionBody": "PasarMIKRO adalah platform agri-fintech Indonesia yang mendigitalkan alur perdagangan dan pembiayaan antara petani kecil dan pembeli terverifikasi, membangun infrastruktur untuk pasar pertanian yang inklusif. Tim kami sendiri menangani setiap lapisan: produk, teknologi, operasional lapangan, risiko, dan pembiayaan dagang.",
+    "missionPillars": [
+      {
+        "title": "KYC dan pendaftaran",
+        "body": "Verifikasi identitas petani dan pendaftaran lahan."
+      },
+      {
+        "title": "Transaksi digital",
+        "body": "Perdagangan dikelola dari awal hingga akhir antara petani dan pembeli terverifikasi."
+      },
+      {
+        "title": "Pembiayaan dan asuransi terintegrasi",
+        "body": "Asuransi untuk petani, serta kredit dagang untuk pedagang dan koperasi terpilih."
+      },
+      {
+        "title": "Rantai nilai tertelusur",
+        "body": "Ketertelusuran dari kebun hingga pembeli untuk berbagai komoditas."
+      }
+    ]
   },
   "about": {
     "title": "Tentang kami",
