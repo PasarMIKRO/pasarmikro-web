@@ -28,6 +28,6 @@ We think it should not be the smallest business in the chain.
 
 ## How Talangin closes the gap
 
-That is why we built [Talangin](/solutions/embedded-finance/): we finance verified trades so upstream suppliers are paid 100% on delivery, while the buyer settles on their own schedule.
+That is why we built [Talangin](/talangin/): we finance verified trades so upstream suppliers are paid 100% on delivery, while the buyer settles on their own schedule.
 
 If this sounds like your supply chain, we would be glad to talk: [hello@pasarmikro.id](mailto:hello@pasarmikro.id).

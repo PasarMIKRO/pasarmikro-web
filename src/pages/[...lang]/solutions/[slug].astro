@@ -4,14 +4,14 @@ import type { ImageMetadata } from 'astro';
 import Base from '../../../layouts/Base.astro';
 import PageHero from '../../../components/PageHero.astro';
 import { locales, localeFromParam, localePath, t } from '../../../i18n';
-import { solutions, type Solution } from '../../../content/solutions';
+import { solutionHref, solutions, type Solution } from '../../../content/solutions';
 import { isLive } from '../../../lib/routes';
 import { site } from '../../../lib/site';
 
 export const prerender = true;
 export function getStaticPaths() {
   return locales.flatMap((l) =>
-    solutions.map((sol) => ({ params: { lang: l === 'en' ? undefined : l, slug: sol.slug }, props: { sol } })),
+    solutions.filter((sol) => !sol.page).map((sol) => ({ params: { lang: l === 'en' ? undefined : l, slug: sol.slug }, props: { sol } })),
   );
 }
 
@@ -101,7 +101,7 @@ const hasShots = sol.process?.some((step) => step.image && shots[step.image.file
           others.map((o) => (
             <li>
               <a
-                href={href(`/solutions/${o.slug}/`)}
+                href={href(solutionHref(o))}
                 class="group block h-full rounded-card bg-mist p-5 transition hover:ring-2 hover:ring-brand-600"
               >
                 <span class="font-bold group-hover:text-brand-600">{o.name[locale]}</span>

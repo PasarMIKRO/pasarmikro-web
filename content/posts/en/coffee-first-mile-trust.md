@@ -28,7 +28,7 @@ The supply is there. So is the demand. What has been missing is the infrastructu
 
 At PasarMIKRO we are building a fully verified, digital trade ecosystem. Four things are built in from the ground up:
 
-- [Embedded finance](/solutions/embedded-finance/)
+- [Embedded finance](/talangin/)
 - [Insurance](/solutions/trade-insurance/)
 - [Traceability](/solutions/program-delivery/)
 - [Field verification](/solutions/field-verification/)

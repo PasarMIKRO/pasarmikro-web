@@ -10,7 +10,7 @@ Questions and answers on `/faq/` (the page also tells search engines they are FA
 | `order` | yes | Whole number; lower shows first. Use the same number in both languages. |
 | `draft` | no | `true` hides it. |
 
-**Answer (the body):** 1 to 4 short paragraphs or a short list. Answer the question in the first sentence, then give the detail. Link to the page that explains more (`/solutions/embedded-finance/`). Only questions people actually ask: from sales calls, WhatsApp, support tickets. Do not write questions to fill the page.
+**Answer (the body):** 1 to 4 short paragraphs or a short list. Answer the question in the first sentence, then give the detail. Link to the page that explains more (`/talangin/`). Only questions people actually ask: from sales calls, WhatsApp, support tickets. Do not write questions to fill the page.
 
 ## Example
 
@@ -22,5 +22,5 @@ order: 2
 
 Talangin is PasarMIKRO's working capital for traders and suppliers. ...
 
-See [how Talangin works](/solutions/embedded-finance/).
+See [how Talangin works](/talangin/).
 ```

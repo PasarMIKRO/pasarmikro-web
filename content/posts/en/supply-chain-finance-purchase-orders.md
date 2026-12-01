@@ -44,7 +44,7 @@ We are not only providing temporary liquidity. We are building the track record 
 
 ## Infrastructure, not just a lending product
 
-At PasarMIKRO we do not see supply chain finance as just a lending product. We see it as critical infrastructure: the engine for growth within trade ecosystems that can scale, with risk calibrated to real transactions. Our embedded trade credit, [Talangin](/solutions/embedded-finance/), is built on this idea.
+At PasarMIKRO we do not see supply chain finance as just a lending product. We see it as critical infrastructure: the engine for growth within trade ecosystems that can scale, with risk calibrated to real transactions. Our embedded trade credit, [Talangin](/talangin/), is built on this idea.
 
 When capital flows with commerce, growth becomes both measurable and sustainable.
 

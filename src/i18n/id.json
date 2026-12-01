@@ -66,7 +66,7 @@
       "women": "Usaha terdaftar yang dikelola perempuan"
     },
     "solutionsTitle": "Layanan untuk setiap tahap perdagangan",
-    "solutionsBody": "Semua layanan memakai catatan transaksi yang sama, sehingga data di balik pinjaman, pemeriksaan lapangan, dan laporan ketertelusuran adalah data yang sama.",
+    "solutionsBody": "Semua layanan memakai catatan transaksi yang sama, sehingga data di balik kredit dagang, pemeriksaan lapangan, dan laporan ketertelusuran adalah data yang sama.",
     "eudrTitle": "Kepatuhan EUDR untuk kopi dan kakao Indonesia",
     "eudrBody": "Regulasi Deforestasi Uni Eropa mewajibkan importir membuktikan bahwa setiap lot berasal dari lahan yang tidak mengalami deforestasi setelah 31 Desember 2020. Kami memetakan lahan petani, menyimpan bukti legalitas dan bebas deforestasi, lalu menghubungkannya ke lot yang Anda beli.",
     "eudrPoints": [
@@ -79,15 +79,21 @@
     "audiences": [
       {
         "title": "Pembeli dan eksportir",
-        "body": "Dapatkan volume terverifikasi dan tertelusur dari petani kecil Indonesia, lengkap dengan data kepatuhan yang diminta pasar Anda."
+        "body": "Dapatkan volume terverifikasi dan tertelusur dari petani kecil Indonesia, lengkap dengan data kepatuhan yang diminta pasar Anda.",
+        "cta": "Beli dengan data EUDR",
+        "href": "/eudr/"
       },
       {
         "title": "Pedagang dan koperasi",
-        "body": "Kelola pembelian, stok, dan pembayaran di aplikasi, dan gunakan modal kerja Talangin untuk menerima pesanan yang lebih besar."
+        "body": "Kelola pembelian, stok, dan pembayaran di aplikasi, dan gunakan modal kerja Talangin untuk menerima pesanan yang lebih besar.",
+        "cta": "Minta penawaran Talangin",
+        "href": "/talangin/"
       },
       {
         "title": "Program dan institusi",
-        "body": "Jalankan program ketertelusuran, inklusi, dan pemantauan bersama kami, seperti yang dilakukan IKEA, Findora, dan Unilever."
+        "body": "Jalankan program ketertelusuran, inklusi, dan pemantauan bersama kami, seperti yang dilakukan IKEA, Findora, dan Unilever.",
+        "cta": "Jalankan program bersama kami",
+        "href": "/solutions/program-delivery/"
       }
     ],
     "testimonialsTitle": "Dari para pengguna PasarMIKRO",
@@ -108,7 +114,9 @@
       "Modal kerja Talangin untuk pedagang",
       "Ketertelusuran dari kebun hingga pembeli"
     ],
-    "viewAllSolutions": "Lihat semua solusi"
+    "viewAllSolutions": "Lihat semua solusi",
+    "impactCta": "Lihat dampak kami",
+    "caseStudiesCta": "Lihat semua studi kasus"
   },
   "about": {
     "title": "Tentang kami",

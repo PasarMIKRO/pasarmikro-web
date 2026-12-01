@@ -13,6 +13,9 @@ const map: Record<string, string> = {
   '/platform-news/': '/insights/',
   '/service-details/': '/solutions/',
   '/terms-and-condition/': '/terms-and-conditions/',
+  // Solutions with their own landing page (src/content/solutions.ts, `page`).
+  '/solutions/embedded-finance/': '/talangin/',
+  '/id/solutions/embedded-finance/': '/id/talangin/',
   // No '/404/' entry: rendering the 404 page rewrites to /404 and runs this middleware again.
 };
 

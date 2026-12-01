@@ -2,7 +2,7 @@
 import { localePath, locales, t, type Locale } from '../i18n';
 import { isLive } from '../lib/routes';
 import { site } from '../lib/site';
-import { embeddedInsurance, solutions } from '../content/solutions';
+import { embeddedInsurance, solutionHref, solutions } from '../content/solutions';
 import Logo from './Logo.astro';
 
 interface Props {
@@ -24,7 +24,7 @@ const groups = [
     label: d.solutions,
     overview: link(d.allSolutions, '/solutions/'),
     items: [
-      ...solutions.map((s) => link(s.name[locale], `/solutions/${s.slug}/`, s.summary[locale])),
+      ...solutions.map((s) => link(s.name[locale], solutionHref(s), s.summary[locale])),
       link(embeddedInsurance.name[locale], embeddedInsurance.href, embeddedInsurance.summary[locale]),
     ],
   },

@@ -28,6 +28,6 @@ Menurut kami, yang menanggung seharusnya bukan usaha terkecil di rantai pasok.
 
 ## Cara Talangin menutup celah
 
-Karena itulah kami membangun [Talangin](/id/solutions/embedded-finance/): kami membiayai transaksi yang sudah terverifikasi agar pemasok di hulu dibayar 100% saat barang diterima, sementara pembeli melunasi sesuai jadwalnya sendiri.
+Karena itulah kami membangun [Talangin](/id/talangin/): kami membiayai transaksi yang sudah terverifikasi agar pemasok di hulu dibayar 100% saat barang diterima, sementara pembeli melunasi sesuai jadwalnya sendiri.
 
 Jika ini terdengar seperti rantai pasok Anda, mari berdiskusi: [hello@pasarmikro.id](mailto:hello@pasarmikro.id).

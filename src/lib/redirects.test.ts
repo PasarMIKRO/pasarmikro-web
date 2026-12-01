@@ -21,6 +21,10 @@ describe('legacyRedirect', () => {
     ['/en/eudr', '/eudr/'],
     ['/en/about.html', '/about/'],
     ['/en/blog/', '/insights/'],
+    ['/solutions/embedded-finance/', '/talangin/'],
+    ['/solutions/embedded-finance', '/talangin/'],
+    ['/id/solutions/embedded-finance/', '/id/talangin/'],
+    ['/en/solutions/embedded-finance/', '/talangin/'],
   ])('%s → %s', (from, to) => {
     expect(legacyRedirect(from)).toBe(to);
   });

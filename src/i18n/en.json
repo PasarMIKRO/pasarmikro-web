@@ -66,7 +66,7 @@
       "women": "Registered businesses run by women"
     },
     "solutionsTitle": "Services for each step of the trade",
-    "solutionsBody": "Every service works from the same transaction records, so the data behind a loan, a field check and a traceability report is the same data.",
+    "solutionsBody": "Every service works from the same transaction records, so the data behind trade credit, a field check and a traceability report is the same data.",
     "eudrTitle": "EUDR compliance for Indonesian coffee and cocoa",
     "eudrBody": "The EU Deforestation Regulation asks importers to prove that each lot comes from land that was not deforested after 31 December 2020. We map the farm plots, keep the legality and deforestation evidence, and link it to the lots you buy.",
     "eudrPoints": [
@@ -79,15 +79,21 @@
     "audiences": [
       {
         "title": "Buyers and exporters",
-        "body": "Source verified, traceable volumes from Indonesian smallholders, with the compliance data your markets ask for."
+        "body": "Source verified, traceable volumes from Indonesian smallholders, with the compliance data your markets ask for.",
+        "cta": "Source with EUDR records",
+        "href": "/eudr/"
       },
       {
         "title": "Traders and cooperatives",
-        "body": "Run purchasing, stock and payments in the app, and use Talangin working capital to take on bigger orders."
+        "body": "Run purchasing, stock and payments in the app, and use Talangin working capital to take on bigger orders.",
+        "cta": "Get a Talangin quote",
+        "href": "/talangin/"
       },
       {
         "title": "Programs and institutions",
-        "body": "Run traceability, inclusion and monitoring programs with us, as IKEA, Findora and Unilever have."
+        "body": "Run traceability, inclusion and monitoring programs with us, as IKEA, Findora and Unilever have.",
+        "cta": "Run a program with us",
+        "href": "/solutions/program-delivery/"
       }
     ],
     "testimonialsTitle": "From the people who use PasarMIKRO",
@@ -108,7 +114,9 @@
       "Talangin working capital for traders",
       "Traceability from farm to buyer"
     ],
-    "viewAllSolutions": "See all solutions"
+    "viewAllSolutions": "See all solutions",
+    "impactCta": "See our impact",
+    "caseStudiesCta": "See all case studies"
   },
   "about": {
     "title": "About us",

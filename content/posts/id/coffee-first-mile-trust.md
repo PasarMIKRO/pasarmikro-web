@@ -28,7 +28,7 @@ Pasokannya ada. Permintaannya juga ada. Yang selama ini belum ada adalah infrast
 
 Di PasarMIKRO, kami membangun ekosistem perdagangan digital yang sepenuhnya terverifikasi. Empat hal sudah tertanam sejak awal:
 
-- [Pembiayaan terintegrasi](/id/solutions/embedded-finance/)
+- [Pembiayaan terintegrasi](/id/talangin/)
 - [Asuransi](/id/solutions/trade-insurance/)
 - [Ketertelusuran](/id/solutions/program-delivery/)
 - [Verifikasi lapangan](/id/solutions/field-verification/)

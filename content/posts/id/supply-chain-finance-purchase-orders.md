@@ -44,7 +44,7 @@ Kami tidak hanya memberi likuiditas sementara. Kami membangun rekam jejak yang d
 
 ## Infrastruktur, bukan sekadar produk pinjaman
 
-Di PasarMIKRO, kami tidak memandang pembiayaan rantai pasok sebagai produk pinjaman semata. Kami melihatnya sebagai infrastruktur penting: penggerak pertumbuhan di dalam ekosistem perdagangan yang bisa berkembang dalam skala besar, dengan risiko yang diukur dari transaksi nyata. Kredit dagang terintegrasi kami, [Talangin](/id/solutions/embedded-finance/), dibangun dengan pemikiran ini.
+Di PasarMIKRO, kami tidak memandang pembiayaan rantai pasok sebagai produk pinjaman semata. Kami melihatnya sebagai infrastruktur penting: penggerak pertumbuhan di dalam ekosistem perdagangan yang bisa berkembang dalam skala besar, dengan risiko yang diukur dari transaksi nyata. Kredit dagang terintegrasi kami, [Talangin](/id/talangin/), dibangun dengan pemikiran ini.
 
 Ketika modal mengalir bersama perdagangan, pertumbuhan menjadi terukur sekaligus berkelanjutan.
 

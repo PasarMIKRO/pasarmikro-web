@@ -62,9 +62,14 @@ const [slides, metrics, quotes, cases] = await Promise.all([
       <div class="relative -mt-8 grid gap-4 md:grid-cols-3 lg:-mt-10">
         {
           h.audiences.map((a) => (
-            <div class="rounded-card bg-white p-6 shadow-lg shadow-ink/5">
+            <div class="flex flex-col rounded-card bg-white p-6 shadow-lg shadow-ink/5">
               <h2 class="text-lg font-bold text-brand-700">{a.title}</h2>
               <p class="mt-2 leading-relaxed text-muted">{a.body}</p>
+              {isLive(a.href) && (
+                <a href={href(a.href)} class="mt-auto inline-flex min-h-11 items-center gap-1.5 pt-4 font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+                  {a.cta} <span aria-hidden="true">→</span>
+                </a>
+              )}
             </div>
           ))
         }
@@ -83,6 +88,13 @@ const [slides, metrics, quotes, cases] = await Promise.all([
               </div>
             ))}
           </dl>
+        )
+      }
+      {
+        metrics.length > 0 && isLive('/impact/') && (
+          <a href={href('/impact/')} class="mt-5 inline-flex min-h-11 items-center gap-1.5 font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+            {h.impactCta} <span aria-hidden="true">→</span>
+          </a>
         )
       }
 
@@ -178,7 +190,10 @@ const [slides, metrics, quotes, cases] = await Promise.all([
   {
     cases.length > 0 && isLive('/case-studies/') && (
       <section class="container-page py-16 lg:py-24">
-        <SectionHeading title={h.caseStudiesTitle} />
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <SectionHeading title={h.caseStudiesTitle} />
+          <a href={href('/case-studies/')} class="btn-secondary shrink-0">{h.caseStudiesCta}</a>
+        </div>
         <div class="mt-10 grid gap-6 md:grid-cols-3">
           {cases.map((c) => (
             <div class="rounded-card ring-1 ring-line">

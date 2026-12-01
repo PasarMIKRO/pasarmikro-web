@@ -6,7 +6,7 @@ const live = new Set<string>([
   '/',
   '/about/',
   '/solutions/',
-  ...solutions.map((s) => `/solutions/${s.slug}/`),
+  ...solutions.filter((s) => !s.page).map((s) => `/solutions/${s.slug}/`),
   '/eudr/',
   '/talangin/',
   '/talangin/buyers/',

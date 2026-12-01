@@ -14,18 +14,24 @@ export interface Solution {
   process?: { title: L; body: L; image?: { file: string; alt: L } }[];
   /** A dedicated landing page for this solution, linked from its detail page. */
   landing?: { href: string; label: L };
+  /** The solution's own page replaces the /solutions/ detail page: menus and cards link here, and the old URL redirects (src/lib/redirects.ts). */
+  page?: string;
 }
+
+/** Where menus and cards send people for a solution. */
+export const solutionHref = (s: Pick<Solution, 'slug' | 'page'>) => s.page ?? `/solutions/${s.slug}/`;
 
 // Copy carried over from the old /solutions/ page. Indonesian is a first translation for review.
 export const solutions: Solution[] = [
   {
     slug: 'embedded-finance',
+    page: '/talangin/',
     landing: { href: '/talangin/', label: { en: 'Get a Talangin quote', id: 'Minta penawaran Talangin' } },
-    name: { en: 'Embedded finance', id: 'Pembiayaan terintegrasi' },
-    title: { en: 'Embedded finance & trade credit (Talangin)', id: 'Pembiayaan & kredit dagang terintegrasi (Talangin)' },
+    name: { en: 'Talangin trade credit', id: 'Kredit dagang Talangin' },
+    title: { en: 'Talangin: trade credit built into every trade', id: 'Talangin: kredit dagang yang menyatu dengan setiap transaksi' },
     summary: {
-      en: 'Short-term working capital and trade credit built into every transaction.',
-      id: 'Modal kerja jangka pendek dan kredit dagang yang menyatu dengan setiap transaksi.',
+      en: 'We pay your suppliers upfront against your buyer’s purchase order. You pay us back when your buyer pays.',
+      id: 'Kami membayar pemasok Anda di muka berdasarkan purchase order pembeli. Anda membayar kami setelah pembeli membayar.',
     },
     body: {
       en: 'PasarMIKRO funds trades in real time for verified users, so buyers and suppliers can trade faster, safer and at larger volumes.',

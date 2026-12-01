@@ -7,13 +7,13 @@ highlight:
   en: Talangin trade finance
   id: Pembiayaan dagang Talangin
 body:
-  en: Traders and suppliers get credit against confirmed purchase orders, so they can pay farmers on time and take on bigger orders.
-  id: Pedagang dan pemasok mendapat kredit berdasarkan pesanan pembelian yang terkonfirmasi, sehingga bisa membayar petani tepat waktu dan menerima pesanan lebih besar.
+  en: Talangin pays your suppliers upfront, up to 75% of your buyer's purchase order, so you can take on bigger orders. You pay us back when your buyer pays.
+  id: Talangin membayar pemasok Anda di muka, hingga 75% dari purchase order pembeli, sehingga Anda bisa menerima pesanan lebih besar. Anda membayar kami setelah pembeli membayar.
 cta:
   label:
-    en: How Talangin works
-    id: Cara kerja Talangin
-  href: /solutions/embedded-finance/
+    en: Get a Talangin quote
+    id: Minta penawaran Talangin
+  href: /talangin/
 image: ./images/rice-field-farmer.jpg
 imageAlt:
   en: A farmer in a conical hat standing in a rice field
