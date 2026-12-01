@@ -66,7 +66,7 @@ const [slides, metrics, quotes, cases] = await Promise.all([
               <h2 class="text-lg font-bold text-brand-700">{a.title}</h2>
               <p class="mt-2 leading-relaxed text-muted">{a.body}</p>
               {isLive(a.href) && (
-                <a href={href(a.href)} class="mt-auto inline-flex min-h-11 items-center gap-1.5 pt-4 font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+                <a href={href(a.href)} class="mt-auto inline-flex min-h-11 items-center gap-1.5 pt-4 font-semibold text-brand-600 hover:underline">
                   {a.cta} <span aria-hidden="true">→</span>
                 </a>
               )}
@@ -92,7 +92,7 @@ const [slides, metrics, quotes, cases] = await Promise.all([
       }
       {
         metrics.length > 0 && isLive('/impact/') && (
-          <a href={href('/impact/')} class="mt-5 inline-flex min-h-11 items-center gap-1.5 font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+          <a href={href('/impact/')} class="mt-5 inline-flex min-h-11 items-center gap-1.5 font-semibold text-brand-600 hover:underline">
             {h.impactCta} <span aria-hidden="true">→</span>
           </a>
         )
