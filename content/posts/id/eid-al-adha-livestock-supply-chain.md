@@ -2,6 +2,8 @@
 type: insight
 title: "Iduladha dan peternak kecil di balik setiap hewan kurban"
 excerpt: Jutaan hewan ternak berpindah tangan di Indonesia menjelang musim kurban, sebagian besar dibesarkan peternak kecil yang sering tidak mendapat harga adil dan pembiayaan formal.
+seoTitle: "Iduladha dan peternak kecil hewan kurban"
+seoDescription: "Jutaan hewan berpindah tangan sebelum musim kurban, kebanyakan dari peternak kecil yang sering tidak mendapat harga adil dan pembiayaan formal."
 publishedAt: 2026-05-27
 tags: [Peternakan, Iduladha, Peternak kecil, Pembiayaan dagang]
 cover: ../images/eid-al-adha-livestock-supply-chain.jpg

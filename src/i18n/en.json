@@ -4,7 +4,7 @@
   "ogLocale": "en_US",
   "meta": {
     "siteName": "PasarMIKRO",
-    "defaultDescription": "PasarMIKRO digitizes Indonesian smallholder supply chains with trade finance, traceability, field verification and EUDR compliance support for coffee, cocoa and other commodities."
+    "defaultDescription": "PasarMIKRO runs smallholder trade in Indonesia with trade credit, traceability, field checks and EUDR support for coffee, cocoa and more."
   },
   "nav": {
     "home": "Home",
@@ -133,11 +133,12 @@
     "quote": "There is no better time than now to start the change!",
     "quoteBy": "Dien and Hugo, co-founders of PasarMIKRO",
     "recognitionTitle": "Google Play Best of 2023",
-    "recognition": "The PasarMIKRO app received an honorable mention in the Best Hidden Gems category."
+    "recognition": "The PasarMIKRO app received an honorable mention in the Best Hidden Gems category.",
+    "metaTitle": "About PasarMIKRO: agri trade for smallholders"
   },
   "solutions": {
     "title": "Solutions",
-    "description": "Trade finance, trusted trade, risk and credit assessment, field verification, trade insurance, traceability programs, institutional tools and Mikro ERP for Indonesian smallholder supply chains.",
+    "description": "Trade finance, trusted trade, risk checks, field verification, insurance, traceability programs and Mikro ERP for Indonesian smallholder supply chains.",
     "heroTitle": "One platform for smallholder trade, finance and traceability",
     "highlight": "Eight services, one set of records",
     "featuredTitle": "All services",
@@ -149,7 +150,8 @@
     "eudrTitle": "Selling coffee or cocoa to the EU?",
     "eudrBody": "Our EUDR program combines plot mapping, compliance records and traceable trade for Indonesian coffee and cocoa.",
     "eudrCta": "See the EUDR program",
-    "askCta": "Ask about this service"
+    "askCta": "Ask about this service",
+    "metaTitle": "Agri trade, finance and traceability solutions"
   },
   "contact": {
     "title": "Contact us",
@@ -232,7 +234,27 @@
     "tags": "Tags",
     "more": "More",
     "backToCaseStudies": "All case studies",
-    "backToInsights": "All insights and news"
+    "backToInsights": "All insights and news",
+    "caseStudiesMetaTitle": "Case studies: smallholder trade and traceability",
+    "insightsMetaTitle": "Insights on EUDR, agri trade and supply chain finance",
+    "cta": {
+      "eudr": {
+        "title": "Getting ready for EUDR?",
+        "body": "We map farm plots, keep the compliance evidence and link it to the lots you buy.",
+        "button": "See the EUDR program"
+      },
+      "talangin": {
+        "title": "Need working capital for a confirmed order?",
+        "body": "Talangin pays your suppliers upfront, up to 75% of your buyer's purchase order.",
+        "button": "Get a Talangin quote"
+      },
+      "default": {
+        "title": "Want to talk about your supply chain?",
+        "body": "Tell us what you source and where, and we will connect you with the right team.",
+        "button": "Contact us"
+      },
+      "wa": "Chat on WhatsApp"
+    }
   },
   "faq": {
     "title": "Frequently asked questions",
@@ -318,7 +340,8 @@
     "videoHighlight": "The impact in their own words",
     "videoBody1": "From the front porches of villages in Cirebon, home weavers craft rattan work recognized by the world. For them, weaving is more than a job: it is a place to gather and sustain their families.",
     "videoBody2": "With PasarMIKRO, attendance is easier to track and income and expenses become clear, so this extra income truly helps households make ends meet.",
-    "videoBody3": "PasarMIKRO is more than an app; it is a commitment to helping micro-entrepreneurs through technology and digitalization. And this vision does not stop at the rattan weavers of Cirebon: it is the first step toward embracing millions of farmers, breeders and agricultural players across Indonesia."
+    "videoBody3": "PasarMIKRO is more than an app; it is a commitment to helping micro-entrepreneurs through technology and digitalization. And this vision does not stop at the rattan weavers of Cirebon: it is the first step toward embracing millions of farmers, breeders and agricultural players across Indonesia.",
+    "metaTitle": "Our impact on Indonesian smallholders"
   },
   "notFound": {
     "title": "Page not found",

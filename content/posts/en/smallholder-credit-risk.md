@@ -2,6 +2,8 @@
 type: insight
 title: "Smallholder farmers are not too risky to finance. They were hard to see."
 excerpt: "The risk in lending to Indonesian smallholders was never about the farmers. It was the lack of tools to know them. Our Credit & Risk Services give funders verified checks, field visits and ongoing monitoring."
+seoTitle: "Smallholder credit risk: verified data for funders"
+seoDescription: "Lending to Indonesian smallholders was never too risky; funders lacked tools to know them. Verified checks, field visits and monitoring change that."
 publishedAt: 2026-07-01
 tags: [Credit risk, Agri finance, Due diligence, Financial inclusion]
 cover: ../images/smallholder-credit-risk.jpg

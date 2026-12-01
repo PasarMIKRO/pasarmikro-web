@@ -2,6 +2,8 @@
 type: insight
 title: "Mengapa pembayaran yang terlambat paling merugikan usaha terkecil di rantai pasok"
 excerpt: Saat pembeli besar butuh 90 hari untuk melunasi, pengumpul atau koperasi yang sudah membayar petani secara tunai yang menanggung celahnya. Talangin membayar pemasok penuh saat barang diterima.
+seoTitle: "Dampak pembayaran terlambat bagi pemasok"
+seoDescription: "Saat pembeli besar butuh 90 hari untuk membayar, pengepul yang sudah membayar petani menanggung selisihnya. Cara Talangin membayar pemasok saat barang diterima."
 publishedAt: 2026-10-01
 tags: [Pembiayaan rantai pasok, Talangin, UMKM, Modal kerja]
 cover: ../images/late-payments-supply-chain.jpg

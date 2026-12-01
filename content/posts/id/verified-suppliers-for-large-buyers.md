@@ -2,6 +2,8 @@
 type: insight
 title: "Membeli dari hulu rantai pasok Indonesia tanpa untung-untungan: pemasok terverifikasi untuk pembeli besar"
 excerpt: "Saat pemasok datang membawa 10 ton beras tanpa catatan apa pun, pembeli hanya bisa menebak. PasarMIKRO memberi pembeli besar jaringan pemasok tervalidasi dan alat dagang digital, sehingga setiap transaksi dimulai dengan bukti."
+seoTitle: "Pemasok terverifikasi untuk pembeli besar"
+seoDescription: "Pemasok datang dengan 10 ton beras tanpa catatan. PasarMIKRO memberi pembeli besar jaringan pemasok terverifikasi, sehingga setiap transaksi berawal dari bukti."
 publishedAt: 2026-07-10
 tags: [Pengadaan, Verifikasi pemasok, Pembiayaan dagang, Beras]
 cover: ../images/verified-suppliers-for-large-buyers.jpg

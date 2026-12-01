@@ -17,6 +17,8 @@ Articles. `type` decides where a post appears:
 | `type` | yes | `case-study`, `insight` or `news`. |
 | `title` | yes | Max 120 characters. Specific: who, where, what. "Ngawi: Indonesia’s rice powerhouse, facing real challenges", not "A success story". |
 | `excerpt` | yes | One or two sentences, max 300 characters. Shown on cards, in search results and at the top of the article. |
+| `seoTitle` | recommended | Max 50 characters. The title Google shows (the site adds " | PasarMIKRO"). Lead with the words people search for: "EUDR traceability for Indonesian agri exports". Only when `title` is longer than 50. |
+| `seoDescription` | when `excerpt` is over 160 | Max 160 characters. The text under the title in Google. |
 | `publishedAt` | yes | `YYYY-MM-DD`. Newest shows first. |
 | `author` | no | Person or team name. Default `PasarMIKRO`. |
 | `tags` | no | Up to 8 short tags: `[EUDR, Coffee, Lampung]`. |

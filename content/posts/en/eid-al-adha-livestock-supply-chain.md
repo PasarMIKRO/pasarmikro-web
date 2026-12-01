@@ -2,6 +2,7 @@
 type: insight
 title: "Eid al-Adha and the smallholder breeders behind every Qurban animal"
 excerpt: Millions of livestock change hands across Indonesia before Qurban season, most raised by smallholder breeders who often lack fair pricing and formal financing.
+seoTitle: "Eid al-Adha and smallholder livestock breeders"
 publishedAt: 2026-05-27
 tags: [Livestock, Eid al-Adha, Smallholders, Trade finance]
 cover: ../images/eid-al-adha-livestock-supply-chain.jpg

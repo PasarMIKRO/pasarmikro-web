@@ -2,6 +2,8 @@
 type: insight
 title: "Why late payments hurt the smallest business in the supply chain"
 excerpt: When a large buyer takes 90 days to settle, the collector or cooperative that already paid farmers in cash carries the gap. Talangin pays suppliers in full on delivery.
+seoTitle: "How late payments hurt agri suppliers"
+seoDescription: "When a large buyer takes 90 days to pay, the collector who paid farmers in cash carries the gap. How Talangin pays suppliers on delivery."
 publishedAt: 2026-10-01
 tags: [Supply chain finance, Talangin, MSME, Working capital]
 cover: ../images/late-payments-supply-chain.jpg

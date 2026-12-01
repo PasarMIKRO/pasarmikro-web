@@ -38,6 +38,8 @@ const posts = defineCollection({
         type: z.enum(['case-study', 'insight', 'news']),
         title: text(120),
         excerpt: text(300),
+        seoTitle: text(50).optional(),
+        seoDescription: text(160).optional(),
         publishedAt: z.coerce.date(),
         author: text(80).default('PasarMIKRO'),
         tags: z.array(text(40)).max(8).default([]),

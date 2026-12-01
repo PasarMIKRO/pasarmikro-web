@@ -2,6 +2,8 @@
 type: news
 title: "Webinar bersama Sustainable Spices Initiative Indonesia tentang transparansi rantai pasok rempah"
 excerpt: Pada Maret 2026, PasarMIKRO mengadakan webinar bersama Sustainable Spices Initiative Indonesia (SSII) dan anggotanya untuk membahas cara menjaga data perdagangan dari petani sampai eksportir.
+seoTitle: "Webinar transparansi rantai pasok rempah (SSII)"
+seoDescription: "PasarMIKRO dan Sustainable Spices Initiative Indonesia membahas cara menjaga data perdagangan tetap utuh dari petani rempah hingga eksportir."
 publishedAt: 2026-04-14
 tags: [Rempah, Ketertelusuran, SSII, Rantai pasok]
 cover: ../images/spice-supply-chain-webinar-ssii.jpg

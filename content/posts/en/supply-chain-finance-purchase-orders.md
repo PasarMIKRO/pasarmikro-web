@@ -2,6 +2,8 @@
 type: insight
 title: "Confirmed orders, no cash: how supply chain finance closes the SME liquidity gap"
 excerpt: "Many SMEs have confirmed purchase orders and committed buyers but no money to start production. Supply chain finance built on verified transactions closes that gap, and builds a credit history along the way."
+seoTitle: "Purchase order financing for agri SMEs"
+seoDescription: "SMEs with confirmed purchase orders often lack cash to start. How supply chain finance on verified trades closes the gap and builds a credit history."
 publishedAt: 2026-02-25
 tags: [Supply chain finance, SME finance, Embedded finance, Working capital]
 cover: ../images/supply-chain-finance-purchase-orders.jpg

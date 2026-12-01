@@ -2,6 +2,8 @@
 type: news
 title: "Selamat Hari Raya Idul Fitri 1447 H: thank you to our shareholders, investors and partners"
 excerpt: Eid al-Fitr greetings from the PasarMIKRO family, and our thanks to the shareholders, investors and partners who have supported our work with micro and small businesses across Indonesia.
+seoTitle: "Eid al-Fitr 1447 H greetings from PasarMIKRO"
+seoDescription: "Eid al-Fitr greetings from PasarMIKRO, with thanks to the shareholders, investors and partners behind our work with Indonesian micro businesses."
 publishedAt: 2026-03-20
 tags: [Eid al-Fitr, Ramadan, Partners]
 cover: ../images/eid-al-fitr-2026.jpg

@@ -2,6 +2,8 @@
 type: insight
 title: "Rotan: komoditas berkelanjutan yang tertahan oleh rantai pasoknya"
 excerpt: Indonesia memasok sekitar 80% hingga 85% kebutuhan bahan baku rotan dunia, tetapi sebagian besar pengumpulnya masih berpenghasilan di bawah nilai pasar. Rantai pasok digital yang andal bisa mengubahnya.
+seoTitle: "Masalah rantai pasok rotan Indonesia"
+seoDescription: "Indonesia memasok 80 hingga 85% bahan baku rotan dunia, tetapi kebanyakan pengepul masih dibayar di bawah harga pasar. Rantai pasok digital bisa mengubahnya."
 publishedAt: 2026-05-13
 tags: [Rotan, Rantai pasok, Keberlanjutan, Ketertelusuran, Pembiayaan dagang]
 cover: ../images/rattan-supply-chain-indonesia.jpg

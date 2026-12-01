@@ -2,6 +2,8 @@
 type: news
 title: "Selamat Hari Raya Idul Fitri 1447 H: terima kasih untuk pemegang saham, investor, dan mitra kami"
 excerpt: Ucapan Idul Fitri dari keluarga besar PasarMIKRO, sekaligus terima kasih kepada pemegang saham, investor, dan mitra yang mendukung kerja kami bersama usaha mikro dan kecil di seluruh Indonesia.
+seoTitle: "Selamat Idul Fitri 1447 H dari PasarMIKRO"
+seoDescription: "Ucapan Idul Fitri dari PasarMIKRO, dan terima kasih kepada pemegang saham, investor, dan mitra yang mendukung kerja kami bersama usaha mikro."
 publishedAt: 2026-03-20
 tags: [Idul Fitri, Ramadan, Mitra]
 cover: ../images/eid-al-fitr-2026.jpg

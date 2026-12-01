@@ -18,7 +18,7 @@ const typeLabel = p.type === 'news' ? d.news : p.type === 'insight' ? d.insight 
 <a href={href} class="group flex h-full flex-col overflow-hidden rounded-card bg-white" lang={post.foreign ? post.locale : undefined} data-post-type={p.type}>
   {
     p.cover ? (
-      <Image src={p.cover} alt="" widths={[400, 700]} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" class="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
+      <Image src={p.cover} alt={p.coverAlt ?? ''} widths={[400, 700]} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" class="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-[1.02]" />
     ) : (
       <div class="panel-teal aspect-[16/10] w-full" aria-hidden="true" />
     )

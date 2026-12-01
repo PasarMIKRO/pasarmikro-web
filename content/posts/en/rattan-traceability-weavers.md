@@ -2,6 +2,8 @@
 type: insight
 title: "Rattan traceability in Indonesia starts with the homeweaver, not the factory"
 excerpt: Indonesia's rattan homeweavers work with no transaction records. For brands facing ESG and due diligence demands, that is a traceability gap, and PasarMIKRO closes it at the weaver level.
+seoTitle: "Rattan traceability starts with homeweavers"
+seoDescription: "Indonesia's rattan homeweavers trade with no records, a gap for brands facing ESG and due diligence rules. How PasarMIKRO closes it at the weaver level."
 publishedAt: 2026-06-03
 tags: [Rattan, Traceability, ESG, Due diligence, Responsible sourcing]
 cover: ../images/rattan-traceability-weavers.jpg

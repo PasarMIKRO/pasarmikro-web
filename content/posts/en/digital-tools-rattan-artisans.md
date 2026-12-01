@@ -2,6 +2,7 @@
 type: insight
 title: "Digital tools for West Java's rattan artisans: practical, simple and built around real needs"
 excerpt: Dien Wong on a year in the rattan supply chain, from harvesters to artisans, and why digital tools for artisans have to be practical, inclusive and quick to use.
+seoTitle: "Digital tools for West Java rattan artisans"
 publishedAt: 2026-01-30
 author: Dien Wong
 tags: [Rattan, West Java, Artisans, Digitalization, Traceability]

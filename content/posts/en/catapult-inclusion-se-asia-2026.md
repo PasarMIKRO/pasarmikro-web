@@ -2,6 +2,7 @@
 type: news
 title: "PasarMIKRO selected for the next stage of Catapult: Inclusion SE Asia 2026"
 excerpt: Thijs Penning represented PasarMIKRO in the first week of the LHoFT programme in June 2026. We continue to the next stage in Singapore in November.
+seoTitle: "PasarMIKRO advances in Catapult: Inclusion 2026"
 publishedAt: 2026-07-16
 tags: [Fintech, Financial inclusion, Catapult, LHoFT]
 cover: ../images/catapult-inclusion-se-asia-2026.jpg

@@ -2,6 +2,8 @@
 type: case-study
 title: "Cirebon rattan digitalization kickoff: suppliers, subcontractors and homeweavers start working digitally"
 excerpt: On 2 April 2026, PasarMIKRO held a Digitalization Kickoff Training for the rattan craft ecosystem in Cirebon. Eliza Octavianie on what the system covers and why visibility matters.
+seoTitle: "Cirebon rattan supply chain goes digital"
+seoDescription: "PasarMIKRO's digitalization kickoff in Cirebon: how rattan suppliers, subcontractors and homeweavers now record trade digitally."
 publishedAt: 2026-04-09
 author: Eliza Octavianie
 tags: [Rattan, Cirebon, Digitalization, Traceability, MSME]

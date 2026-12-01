@@ -2,6 +2,8 @@
 type: insight
 title: "Ketertelusuran rotan di Indonesia dimulai dari penganyam rumahan, bukan dari pabrik"
 excerpt: Penganyam rotan rumahan di Indonesia bekerja tanpa catatan transaksi. Bagi merek yang menghadapi tuntutan ESG dan uji tuntas, ini celah ketertelusuran, dan PasarMIKRO menutupnya di tingkat penganyam.
+seoTitle: "Ketertelusuran rotan dari penganyam rumahan"
+seoDescription: "Penganyam rotan rumahan bekerja tanpa catatan transaksi, celah bagi merek yang menghadapi tuntutan ESG dan uji tuntas. Cara PasarMIKRO menutupnya."
 publishedAt: 2026-06-03
 tags: [Rotan, Ketertelusuran, ESG, Uji tuntas, Pengadaan bertanggung jawab]
 cover: ../images/rattan-traceability-weavers.jpg

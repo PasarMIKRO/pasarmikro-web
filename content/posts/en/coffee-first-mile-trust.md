@@ -2,6 +2,8 @@
 type: insight
 title: "Coffee's informal first mile is a trust problem, and it can be fixed"
 excerpt: "Between the farm and the cup, coffee passes through layers of informal trade with no visibility, verification or recourse. PasarMIKRO builds the verified, digital trade infrastructure that the first mile is missing."
+seoTitle: "Coffee first-mile trade: fixing the trust gap"
+seoDescription: "Coffee passes through layers of informal trade before export. How verified digital trade records fix the first mile for buyers and farmers."
 publishedAt: 2026-06-19
 tags: [Coffee, First mile, Traceability, Smallholders]
 cover: ../images/coffee-first-mile-trust.jpg

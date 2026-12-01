@@ -2,6 +2,7 @@
 type: news
 title: "PasarMIKRO terpilih ke tahap berikutnya Catapult: Inclusion SE Asia 2026"
 excerpt: Thijs Penning mewakili PasarMIKRO di minggu pertama program LHoFT pada Juni 2026. Kami melaju ke tahap berikutnya di Singapura pada November.
+seoTitle: "PasarMIKRO lolos tahap lanjut Catapult 2026"
 publishedAt: 2026-07-16
 tags: [Fintech, Inklusi keuangan, Catapult, LHoFT]
 cover: ../images/catapult-inclusion-se-asia-2026.jpg

@@ -23,6 +23,14 @@ const base = postBase(post.type);
 const path = `${base}${slug}/`;
 const isCase = post.type === 'case-study';
 
+// End-of-article box: sends the reader to the product the article is about, or to the contact page.
+const tagSet = post.tags.map((x) => x.toLowerCase());
+const has = (...words: string[]) => tagSet.some((x) => words.some((w) => x.includes(w)));
+const topic = has('eudr', 'traceability', 'esg', 'due diligence') ? 'eudr' : has('talangin', 'finance', 'working capital') ? 'talangin' : 'default';
+const cta = p.cta[topic];
+const ctaHref = localePath(locale, topic === 'eudr' ? '/eudr/' : topic === 'talangin' ? '/talangin/' : '/contact/');
+const waHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(t(locale).common.whatsappText)}`;
+
 const more = (await getPostList(isCase ? ['case-study'] : ['insight', 'news'], locale)).filter((o) => o.slug !== slug).slice(0, 3);
 const cover = post.cover && new URL((await getImage({ src: post.cover, width: 1200, format: 'jpg' })).src, site.url).href;
 
@@ -30,7 +38,7 @@ const articleLd = {
   '@context': 'https://schema.org',
   '@type': isCase ? 'Article' : post.type === 'news' ? 'NewsArticle' : 'BlogPosting',
   headline: post.title,
-  description: post.excerpt,
+  description: post.seoDescription ?? post.excerpt,
   datePublished: post.publishedAt.toISOString(),
   author: { '@type': 'Organization', name: post.author || site.name },
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
@@ -43,8 +51,8 @@ const articleLd = {
 <Base
   locale={locale}
   path={path}
-  title={post.title}
-  description={post.excerpt}
+  title={post.seoTitle ?? post.title}
+  description={post.seoDescription ?? post.excerpt}
   image={cover || undefined}
   translated={translated}
   switchPath={translated ? path : base}
@@ -95,6 +103,17 @@ const articleLd = {
           )
         }
       </div>
+      <aside class="panel-teal relative mt-8 overflow-hidden rounded-card px-6 py-8 sm:px-10" data-cta="article-end">
+        <Mark class="absolute -right-16 -bottom-20 w-[20rem] text-white/[0.08]" />
+        <div class="relative max-w-2xl">
+          <h2 class="text-2xl font-bold tracking-tight text-balance">{cta.title}</h2>
+          <p class="mt-3 text-lg leading-relaxed text-white/90">{cta.body}</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href={ctaHref} class="btn-sun">{cta.button}</a>
+            <a href={waHref} class="btn-outline-light" target="_blank" rel="noopener">{p.cta.wa}</a>
+          </div>
+        </div>
+      </aside>
     </div>
   </article>
 

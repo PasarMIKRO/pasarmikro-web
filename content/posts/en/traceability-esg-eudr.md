@@ -2,6 +2,8 @@
 type: insight
 title: "Traceability is the new price of entry for agri exports to Europe"
 excerpt: "European buyers are shortlisting suppliers around one question: can you prove it? With EUDR applying from 30 December 2026, traceability and ESG data have to come from the field, not from estimates."
+seoTitle: "EUDR traceability for Indonesian agri exports"
+seoDescription: "With EUDR applying from 30 December 2026, European buyers ask suppliers to prove it. Why traceability and ESG data must come from the field."
 publishedAt: 2026-03-05
 tags: [EUDR, Traceability, ESG, Smallholders, Indonesia]
 cover: ../images/traceability-esg-eudr.jpg

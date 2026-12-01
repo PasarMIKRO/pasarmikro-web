@@ -2,6 +2,7 @@
 type: case-study
 title: "Cirebon rattan craftswomen bring their subcontracting businesses onto PasarMIKRO"
 excerpt: Three women who run rattan subcontracting businesses in Cirebon, and how the PasarMIKRO platform is making their payments and transactions clearer.
+seoTitle: "Cirebon rattan craftswomen go digital"
 publishedAt: 2026-04-28
 tags: [Rattan, Cirebon, West Java, Women-led business, MSME]
 cover: ../images/rattan-craftswomen-cirebon.jpg

@@ -2,6 +2,8 @@
 type: insight
 title: "Sarana digital untuk perajin rotan Jawa Barat: praktis, sederhana, dan sesuai kebutuhan nyata"
 excerpt: Dien Wong bercerita tentang setahun menyusuri rantai pasok rotan, dari pemanen sampai perajin, dan mengapa sarana digital bagi perajin harus praktis, inklusif, dan cepat dipakai.
+seoTitle: "Sarana digital untuk perajin rotan Jawa Barat"
+seoDescription: "Dien Wong tentang setahun di rantai pasok rotan, dan mengapa sarana digital bagi perajin harus praktis, inklusif, dan cepat dipakai."
 publishedAt: 2026-01-30
 author: Dien Wong
 tags: [Rotan, Jawa Barat, Perajin, Digitalisasi, Ketertelusuran]

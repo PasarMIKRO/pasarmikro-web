@@ -2,6 +2,8 @@
 type: case-study
 title: "Hands-on digital assistance for rattan subcontractors and weavers"
 excerpt: In the field, every rattan subcontractor and weaver starts with a different level of digital familiarity. Hands-on practice with real examples made the difference.
+seoTitle: "Digital assistance for rattan weavers"
+seoDescription: "Rattan subcontractors and weavers start with different levels of digital skill. Why hands-on practice with real examples made the difference."
 publishedAt: 2026-05-20
 tags: [Rattan, Digitalization, Field assistance, Traceability]
 cover: ../images/rattan-digital-assistance.jpg

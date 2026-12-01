@@ -2,6 +2,8 @@
 type: news
 title: "Laporan Dampak 2025: transaksi lebih dari USD 83 juta dan 25.000+ perdagangan digital"
 excerpt: Laporan Dampak 2025 kami mencatat transaksi lebih dari USD 83 juta dan 7.800+ pengguna terdaftar di 100+ kabupaten. 62% pengguna platform utama kami adalah perempuan.
+seoTitle: "Laporan Dampak PasarMIKRO 2025"
+seoDescription: "Laporan Dampak 2025: transaksi lebih dari USD 83 juta dan 7.800+ pengguna terdaftar di 100+ kabupaten. 62% pengguna utama kami perempuan."
 publishedAt: 2026-08-14
 tags: [Dampak, Inklusi keuangan, Kopi, Medan]
 cover: ../images/impact-report-2025.jpg

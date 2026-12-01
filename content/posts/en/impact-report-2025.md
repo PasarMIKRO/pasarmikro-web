@@ -2,6 +2,7 @@
 type: news
 title: "Our 2025 Impact Report: USD 83M+ in transactions and 25,000+ digital trades"
 excerpt: Our 2025 Impact Report counts USD 83M+ in transactions facilitated and 7,800+ registered users across 100+ districts. 62% of our main platform users are women.
+seoTitle: "PasarMIKRO 2025 Impact Report: USD 83M+ traded"
 publishedAt: 2026-08-14
 tags: [Impact, Financial inclusion, Coffee, Medan]
 cover: ../images/impact-report-2025.jpg

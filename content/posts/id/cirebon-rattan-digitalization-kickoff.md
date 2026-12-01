@@ -2,6 +2,8 @@
 type: case-study
 title: "Kickoff digitalisasi rotan di Cirebon: pemasok, subkontraktor, dan penganyam rumahan mulai bekerja digital"
 excerpt: Pada 2 April 2026, PasarMIKRO mengadakan Pelatihan Kickoff Digitalisasi untuk ekosistem kerajinan rotan di Cirebon. Eliza Octavianie bercerita tentang cakupan sistemnya dan mengapa visibilitas penting.
+seoTitle: "Rantai pasok rotan Cirebon mulai digital"
+seoDescription: "Kickoff digitalisasi PasarMIKRO di Cirebon: cara pemasok, subkontraktor, dan penganyam rotan kini mencatat transaksi secara digital."
 publishedAt: 2026-04-09
 author: Eliza Octavianie
 tags: [Rotan, Cirebon, Digitalisasi, Ketertelusuran, UMKM]

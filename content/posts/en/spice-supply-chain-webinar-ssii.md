@@ -2,6 +2,8 @@
 type: news
 title: "Webinar with Sustainable Spices Initiative Indonesia on transparency in spice supply chains"
 excerpt: In March 2026, PasarMIKRO held a webinar with Sustainable Spices Initiative Indonesia (SSII) and its members to discuss how to keep trade data intact from farmer to exporter.
+seoTitle: "Spice supply chain transparency webinar (SSII)"
+seoDescription: "PasarMIKRO and Sustainable Spices Initiative Indonesia on keeping trade data intact from spice farmer to exporter."
 publishedAt: 2026-04-14
 tags: [Spices, Traceability, SSII, Supply chain]
 cover: ../images/spice-supply-chain-webinar-ssii.jpg

@@ -2,6 +2,8 @@
 type: insight
 title: "Pesanan sudah pasti, modal belum ada: cara pembiayaan rantai pasok menutup celah likuiditas UKM"
 excerpt: "Banyak UKM sudah memegang pesanan pembelian dan pembeli yang pasti, tetapi tidak punya dana untuk mulai berproduksi. Pembiayaan rantai pasok berbasis transaksi terverifikasi menutup celah itu sekaligus membangun riwayat kredit."
+seoTitle: "Pembiayaan purchase order untuk UKM agri"
+seoDescription: "UKM dengan purchase order pasti sering tidak punya modal untuk mulai. Cara pembiayaan rantai pasok dari transaksi terverifikasi menutup celah itu."
 publishedAt: 2026-02-25
 tags: [Pembiayaan rantai pasok, Pembiayaan UKM, Pembiayaan terintegrasi, Modal kerja]
 cover: ../images/supply-chain-finance-purchase-orders.jpg

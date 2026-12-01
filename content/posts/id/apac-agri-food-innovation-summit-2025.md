@@ -2,6 +2,7 @@
 type: news
 title: "Hugo Verwayen akan berbicara di Main Stage Asia-Pacific Agri-Food Innovation Summit 2025"
 excerpt: Co-Founder dan CEO kami bergabung dalam panel Main Stage tentang agri-fintech dan penghidupan masyarakat perdesaan di Singapura, 6 November 2025 pukul 11.40 SGT.
+seoTitle: "CEO PasarMIKRO di APAC Agri-Food Summit 2025"
 publishedAt: 2025-10-31
 tags: [Agri-fintech, Acara, Singapura, Inklusi keuangan]
 cover: ../images/apac-agri-food-innovation-summit-2025.jpg

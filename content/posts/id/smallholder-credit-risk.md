@@ -2,6 +2,8 @@
 type: insight
 title: "Petani kecil bukan terlalu berisiko untuk dibiayai. Mereka hanya sulit terlihat."
 excerpt: "Risiko membiayai petani kecil di Indonesia tidak pernah soal petaninya, melainkan soal tidak adanya alat untuk mengenal mereka. Layanan Credit & Risk kami memberi pemberi dana pemeriksaan terverifikasi, kunjungan lapangan, dan pemantauan berkelanjutan."
+seoTitle: "Risiko kredit petani kecil: data terverifikasi"
+seoDescription: "Petani kecil Indonesia tidak terlalu berisiko untuk dibiayai; pemberi dana hanya kurang alat untuk mengenal mereka. Pemeriksaan terverifikasi mengubahnya."
 publishedAt: 2026-07-01
 tags: [Risiko kredit, Pembiayaan pertanian, Uji tuntas, Inklusi keuangan]
 cover: ../images/smallholder-credit-risk.jpg

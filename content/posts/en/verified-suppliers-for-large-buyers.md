@@ -2,6 +2,8 @@
 type: insight
 title: "Sourcing from Indonesia's first mile without the gamble: verified suppliers for large buyers"
 excerpt: "When a supplier arrives with 10 tons of rice and no records, the buyer has to guess. PasarMIKRO gives large buyers a validated supplier network and digital trade tools, so every deal starts with proof."
+seoTitle: "Verified Indonesian suppliers for large buyers"
+seoDescription: "A supplier arrives with 10 tons of rice and no records. PasarMIKRO gives large buyers a verified supplier network, so every deal starts with proof."
 publishedAt: 2026-07-10
 tags: [Sourcing, Supplier verification, Trade finance, Rice]
 cover: ../images/verified-suppliers-for-large-buyers.jpg

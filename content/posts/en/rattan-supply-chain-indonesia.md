@@ -2,6 +2,8 @@
 type: insight
 title: "Rattan: a sustainable commodity held back by its supply chain"
 excerpt: Indonesia supplies approximately 80% to 85% of global rattan raw material demand, yet most of its collectors still earn below market value. A reliable, digital supply chain can change that.
+seoTitle: "Indonesia's rattan supply chain problem"
+seoDescription: "Indonesia supplies 80 to 85% of the world's raw rattan, yet most collectors earn below market value. How a reliable digital supply chain changes that."
 publishedAt: 2026-05-13
 tags: [Rattan, Supply chain, Sustainability, Traceability, Trade finance]
 cover: ../images/rattan-supply-chain-indonesia.jpg

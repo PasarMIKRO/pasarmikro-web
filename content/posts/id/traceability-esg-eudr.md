@@ -2,6 +2,8 @@
 type: insight
 title: "Ketertelusuran kini menjadi syarat masuk bagi ekspor hasil pertanian ke Eropa"
 excerpt: "Pembeli di Eropa menyusun daftar pemasok berdasarkan satu pertanyaan: bisakah Anda membuktikannya? Dengan EUDR berlaku mulai 30 Desember 2026, data ketertelusuran dan ESG harus berasal dari lapangan, bukan perkiraan."
+seoTitle: "Ketertelusuran EUDR untuk ekspor agri Indonesia"
+seoDescription: "EUDR berlaku mulai 30 Desember 2026 dan pembeli Eropa meminta bukti. Mengapa data ketertelusuran dan ESG harus berasal dari lapangan."
 publishedAt: 2026-03-05
 tags: [EUDR, Ketertelusuran, ESG, Petani kecil, Indonesia]
 cover: ../images/traceability-esg-eudr.jpg

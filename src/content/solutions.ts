@@ -14,6 +14,8 @@ export interface Solution {
   process?: { title: L; body: L; image?: { file: string; alt: L } }[];
   /** A dedicated landing page for this solution, linked from its detail page. */
   landing?: { href: string; label: L };
+  /** Title for Google and the browser tab, max 50 characters; the page heading stays `title`. */
+  seoTitle?: L;
   /** The solution's own page replaces the /solutions/ detail page: menus and cards link here, and the old URL redirects (src/lib/redirects.ts). */
   page?: string;
 }
@@ -87,6 +89,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'trusted-trade',
+    seoTitle: { en: 'Trusted trade and escrow for agri commodities', id: 'Transaksi komoditas aman dengan escrow' },
     name: { en: 'Trusted trade', id: 'Perdagangan tepercaya' },
     title: { en: 'Trusted trade facilitation', id: 'Fasilitasi perdagangan tepercaya' },
     summary: {
@@ -121,6 +124,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'risk-credit',
+    seoTitle: { en: 'Smallholder credit and risk assessment', id: 'Penilaian risiko dan kredit petani kecil' },
     name: { en: 'Risk & credit', id: 'Risiko & kredit' },
     title: { en: 'Counterparty risk & credit assessment', id: 'Penilaian risiko & kredit mitra' },
     summary: {
@@ -160,6 +164,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'field-verification',
+    seoTitle: { en: 'Field verification and supplier inspection', id: 'Verifikasi lapangan dan inspeksi pemasok' },
     name: { en: 'Field verification', id: 'Verifikasi lapangan' },
     title: { en: 'Field verification & inspection', id: 'Verifikasi & inspeksi lapangan' },
     summary: {
@@ -189,6 +194,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'trade-insurance',
+    seoTitle: { en: 'Cargo and warehouse insurance for agri trade', id: 'Asuransi kargo dan gudang untuk perdagangan agri' },
     landing: { href: '/embedded-insurance/', label: { en: 'Crop and climate insurance', id: 'Asuransi tanaman dan iklim' } },
     name: { en: 'Trade insurance', id: 'Asuransi dagang' },
     title: { en: 'Integrated trade insurance', id: 'Asuransi dagang terintegrasi' },
@@ -219,6 +225,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'program-delivery',
+    seoTitle: { en: 'Traceability and smallholder inclusion programs', id: 'Program ketertelusuran dan inklusi petani kecil' },
     name: { en: 'Program delivery', id: 'Pelaksanaan program' },
     title: { en: 'Traceability & digitization programs', id: 'Program ketertelusuran & digitalisasi' },
     summary: {
@@ -266,6 +273,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'institutional-tools',
+    seoTitle: { en: 'White-label agri platform for institutions', id: 'Platform agri white-label untuk institusi' },
     name: { en: 'Institutional tools', id: 'Solusi institusi' },
     title: { en: 'Institutional deployment & white-label', id: 'Penerapan institusi & white-label' },
     summary: {
@@ -300,6 +308,7 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'mikro-erp',
+    seoTitle: { en: 'Mikro ERP: mobile ERP for agri-businesses', id: 'Mikro ERP: ERP seluler untuk usaha agri' },
     name: { en: 'Mikro ERP', id: 'Mikro ERP' },
     title: { en: 'Mikro ERP', id: 'Mikro ERP' },
     summary: {

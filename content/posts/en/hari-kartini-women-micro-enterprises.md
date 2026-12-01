@@ -2,6 +2,8 @@
 type: insight
 title: "Hari Kartini: why women-led micro-enterprises matter to Indonesia's economy"
 excerpt: On Hari Kartini, PasarMIKRO looks at the women-led micro-enterprises at the foundation of Indonesia's economy, the gaps they still face, and what we are building with them.
+seoTitle: "Hari Kartini: women-led micro-enterprises"
+seoDescription: "On Hari Kartini: the women-led micro-enterprises behind Indonesia's economy, the gaps they face, and what PasarMIKRO builds with them."
 publishedAt: 2026-04-21
 tags: [Hari Kartini, Women-led business, MSME, Financial inclusion]
 cover: ../images/hari-kartini-women-micro-enterprises.jpg

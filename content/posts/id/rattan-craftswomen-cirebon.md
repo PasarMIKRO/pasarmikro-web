@@ -2,6 +2,7 @@
 type: case-study
 title: "Perajin rotan perempuan di Cirebon membawa usaha subkontrak mereka ke PasarMIKRO"
 excerpt: Tiga perempuan pemilik usaha subkontrak rotan di Cirebon, dan bagaimana platform PasarMIKRO membuat pembayaran dan transaksi mereka lebih jelas.
+seoTitle: "Perajin rotan perempuan Cirebon go digital"
 publishedAt: 2026-04-28
 tags: [Rotan, Cirebon, Jawa Barat, Usaha perempuan, UMKM]
 cover: ../images/rattan-craftswomen-cirebon.jpg

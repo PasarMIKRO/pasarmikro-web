@@ -4,7 +4,7 @@
   "ogLocale": "id_ID",
   "meta": {
     "siteName": "PasarMIKRO",
-    "defaultDescription": "PasarMIKRO mendigitalkan rantai pasok petani kecil Indonesia dengan pembiayaan dagang, ketertelusuran, verifikasi lapangan, dan dukungan kepatuhan EUDR untuk kopi, kakao, dan komoditas lainnya."
+    "defaultDescription": "PasarMIKRO menjalankan perdagangan petani kecil Indonesia dengan kredit dagang, ketertelusuran, cek lapangan, dan dukungan EUDR."
   },
   "nav": {
     "home": "Beranda",
@@ -133,11 +133,12 @@
     "quote": "Tidak ada waktu yang lebih baik dari sekarang untuk memulai perubahan!",
     "quoteBy": "Dien dan Hugo, pendiri PasarMIKRO",
     "recognitionTitle": "Google Play Best of 2023",
-    "recognition": "Aplikasi PasarMIKRO meraih honorable mention dalam kategori Best Hidden Gems."
+    "recognition": "Aplikasi PasarMIKRO meraih honorable mention dalam kategori Best Hidden Gems.",
+    "metaTitle": "Tentang PasarMIKRO: dagang agri petani kecil"
   },
   "solutions": {
     "title": "Solusi",
-    "description": "Pembiayaan dagang, perdagangan tepercaya, penilaian risiko dan kredit, verifikasi lapangan, asuransi dagang, program ketertelusuran, solusi institusi, dan Mikro ERP untuk rantai pasok petani kecil Indonesia.",
+    "description": "Pembiayaan dagang, perdagangan tepercaya, cek risiko, verifikasi lapangan, asuransi, program ketertelusuran, dan Mikro ERP untuk petani kecil.",
     "heroTitle": "Satu platform untuk perdagangan, pembiayaan, dan ketertelusuran petani kecil",
     "highlight": "Delapan layanan, satu catatan",
     "featuredTitle": "Semua layanan",
@@ -149,7 +150,8 @@
     "eudrTitle": "Menjual kopi atau kakao ke Uni Eropa?",
     "eudrBody": "Program EUDR kami menggabungkan pemetaan lahan, catatan kepatuhan, dan perdagangan tertelusur untuk kopi dan kakao Indonesia.",
     "eudrCta": "Lihat program EUDR",
-    "askCta": "Tanyakan layanan ini"
+    "askCta": "Tanyakan layanan ini",
+    "metaTitle": "Solusi perdagangan, pembiayaan dan ketertelusuran agri"
   },
   "contact": {
     "title": "Hubungi kami",
@@ -232,7 +234,27 @@
     "tags": "Tag",
     "more": "Lainnya",
     "backToCaseStudies": "Semua studi kasus",
-    "backToInsights": "Semua wawasan dan berita"
+    "backToInsights": "Semua wawasan dan berita",
+    "caseStudiesMetaTitle": "Studi kasus perdagangan dan ketertelusuran petani",
+    "insightsMetaTitle": "Wawasan EUDR, dagang agri dan pembiayaan rantai pasok",
+    "cta": {
+      "eudr": {
+        "title": "Bersiap menghadapi EUDR?",
+        "body": "Kami memetakan kebun, menyimpan bukti kepatuhan, dan menghubungkannya ke lot yang Anda beli.",
+        "button": "Lihat program EUDR"
+      },
+      "talangin": {
+        "title": "Butuh modal kerja untuk pesanan yang sudah pasti?",
+        "body": "Talangin membayar pemasok Anda di muka, hingga 75% dari purchase order pembeli.",
+        "button": "Minta penawaran Talangin"
+      },
+      "default": {
+        "title": "Ingin membahas rantai pasok Anda?",
+        "body": "Ceritakan komoditas dan wilayah sumber Anda, dan kami hubungkan dengan tim yang tepat.",
+        "button": "Hubungi kami"
+      },
+      "wa": "Chat lewat WhatsApp"
+    }
   },
   "faq": {
     "title": "Pertanyaan yang sering diajukan",
@@ -318,7 +340,8 @@
     "videoHighlight": "Dampak dalam kata-kata mereka sendiri",
     "videoBody1": "Dari teras-teras rumah di desa-desa Cirebon, para perajin merajut karya rotan yang diakui dunia. Bagi mereka, menganyam bukan sekadar pekerjaan, melainkan ruang untuk berkumpul dan menyambung hidup keluarga.",
     "videoBody2": "Lewat PasarMIKRO, absensi jadi lebih rapi dan pemasukan serta pengeluaran lebih terukur, sehingga penghasilan tambahan ini benar-benar membantu keuangan rumah tangga.",
-    "videoBody3": "PasarMIKRO hadir bukan sekadar sebagai aplikasi, melainkan tekad untuk memberdayakan para mikro hero melalui teknologi dan digitalisasi. Visi ini tidak berhenti di para perajin rotan di Cirebon: ini langkah awal merangkul jutaan petani, peternak, dan pelaku agrikultur di seluruh Indonesia."
+    "videoBody3": "PasarMIKRO hadir bukan sekadar sebagai aplikasi, melainkan tekad untuk memberdayakan para mikro hero melalui teknologi dan digitalisasi. Visi ini tidak berhenti di para perajin rotan di Cirebon: ini langkah awal merangkul jutaan petani, peternak, dan pelaku agrikultur di seluruh Indonesia.",
+    "metaTitle": "Dampak kami bagi petani kecil Indonesia"
   },
   "notFound": {
     "title": "Halaman tidak ditemukan",

@@ -2,6 +2,7 @@
 type: case-study
 title: "Pendampingan digital langsung bagi subkontraktor dan penganyam rotan"
 excerpt: Di lapangan, setiap subkontraktor dan penganyam rotan punya tingkat keakraban digital yang berbeda. Praktik langsung dengan contoh nyata membuat perbedaan.
+seoTitle: "Pendampingan digital penganyam rotan"
 publishedAt: 2026-05-20
 tags: [Rotan, Digitalisasi, Pendampingan lapangan, Ketertelusuran]
 cover: ../images/rattan-digital-assistance.jpg

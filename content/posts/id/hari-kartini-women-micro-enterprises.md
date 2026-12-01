@@ -2,6 +2,8 @@
 type: insight
 title: "Hari Kartini: mengapa usaha mikro yang dipimpin perempuan penting bagi ekonomi Indonesia"
 excerpt: Di Hari Kartini, PasarMIKRO melihat peran usaha mikro yang dipimpin perempuan sebagai fondasi ekonomi Indonesia, hambatan yang masih mereka hadapi, dan apa yang kami bangun bersama mereka.
+seoTitle: "Hari Kartini: usaha mikro milik perempuan"
+seoDescription: "Di Hari Kartini, PasarMIKRO melihat usaha mikro yang dipimpin perempuan, tantangan yang masih mereka hadapi, dan apa yang kami bangun bersama mereka."
 publishedAt: 2026-04-21
 tags: [Hari Kartini, Usaha perempuan, UMKM, Inklusi keuangan]
 cover: ../images/hari-kartini-women-micro-enterprises.jpg

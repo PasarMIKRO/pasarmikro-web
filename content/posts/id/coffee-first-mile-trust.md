@@ -2,6 +2,8 @@
 type: insight
 title: "Hulu rantai pasok kopi yang informal adalah soal kepercayaan, dan itu bisa diperbaiki"
 excerpt: "Dari kebun sampai ke cangkir, kopi melewati lapisan transaksi informal tanpa keterbukaan, verifikasi, atau jalan keluar saat ada masalah. PasarMIKRO membangun infrastruktur dagang digital terverifikasi yang selama ini tidak ada di hulu."
+seoTitle: "Hulu rantai pasok kopi: soal kepercayaan"
+seoDescription: "Kopi melewati banyak lapis perdagangan informal sebelum ekspor. Cara catatan transaksi digital terverifikasi memperbaiki hulu rantai pasok."
 publishedAt: 2026-06-19
 tags: [Kopi, Hulu rantai pasok, Ketertelusuran, Petani kecil]
 cover: ../images/coffee-first-mile-trust.jpg
