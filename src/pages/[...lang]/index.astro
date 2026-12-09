@@ -36,12 +36,13 @@ const [slides, metrics, quotes, cases] = await Promise.all([
 ---
 
 <Base locale={locale} path="/" title={h.title}>
-  <section class="bg-mist py-12 md:py-16 lg:py-20">
-    <div class="container-page">
+  <section class="panel-teal relative overflow-hidden border-b border-white/10 py-12 md:py-16 lg:py-20">
+    <Mark class="absolute -top-24 -right-24 w-[32rem] text-white/[0.06]" />
+    <div class="container-page relative">
       <div class="max-w-4xl">
         <p class="label-sun text-base sm:text-lg">{h.missionHighlight}</p>
         <h1 class="mt-4 text-[2.25rem] leading-[1.1] font-bold tracking-tight text-balance sm:text-5xl">{h.missionTitle}</h1>
-        <p class="mt-5 max-w-3xl text-lg leading-relaxed text-muted">{h.missionBody}</p>
+        <p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/90">{h.missionBody}</p>
       </div>
       <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {
