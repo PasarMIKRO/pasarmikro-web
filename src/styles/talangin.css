@@ -38,3 +38,72 @@
   color: #006386;
   text-decoration: underline;
 }
+
+/* "On top of your own capital": trucks drive along a road; the Talangin truck drives in when the section is seen. */
+.talangin .tl-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tl-spin 0.9s linear infinite;
+}
+.talangin .tl-body {
+  animation: tl-bob 0.6s ease-in-out infinite alternate;
+}
+.talangin .tl-truck:nth-child(2) .tl-body {
+  animation-delay: -0.3s;
+}
+.talangin .tl-truck:nth-child(3) .tl-body {
+  animation-delay: -0.15s;
+}
+.talangin .tl-road {
+  position: relative;
+  height: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  background: #d0d5dd;
+  overflow: hidden;
+}
+.talangin .tl-road::after {
+  content: '';
+  position: absolute;
+  inset: 3px 0 auto;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #ffffff 0 16px, transparent 16px 32px);
+  animation: tl-road 0.7s linear infinite;
+}
+.talangin [data-trucks].tl-armed .tl-new {
+  opacity: 0;
+  transform: translateY(-28px) scale(0.92);
+}
+.talangin [data-trucks].tl-armed.is-seen .tl-new {
+  opacity: 1;
+  transform: none;
+  transition:
+    transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s,
+    opacity 0.35s ease 0.4s;
+}
+@keyframes tl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes tl-bob {
+  to {
+    transform: translateY(-1.5px);
+  }
+}
+@keyframes tl-road {
+  to {
+    background-position: -32px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .talangin .tl-wheel,
+  .talangin .tl-body,
+  .talangin .tl-road::after {
+    animation: none;
+  }
+  .talangin [data-trucks] .tl-new {
+    opacity: 1;
+    transform: none;
+  }
+}
