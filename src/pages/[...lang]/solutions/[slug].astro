@@ -33,7 +33,33 @@ const shots = Object.fromEntries(
 const hasShots = sol.process?.some((step) => step.image && shots[step.image.file]);
 ---
 
-<Base locale={locale} path={`/solutions/${sol.slug}/`} title={sol.seoTitle?.[locale] ?? sol.title[locale]} description={sol.body[locale]}>
+<Base
+  locale={locale}
+  path={`/solutions/${sol.slug}/`}
+  title={sol.seoTitle?.[locale] ?? sol.title[locale]}
+  description={sol.body[locale]}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: sol.title[locale],
+      description: sol.body[locale],
+      serviceType: sol.name[locale],
+      url: new URL(href(`/solutions/${sol.slug}/`), site.url).href,
+      provider: { '@id': `${site.url}/#organization` },
+      areaServed: { '@type': 'Country', name: 'Indonesia' },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: t(locale).nav.home, item: new URL(href('/'), site.url).href },
+        { '@type': 'ListItem', position: 2, name: s.title, item: new URL(href('/solutions/'), site.url).href },
+        { '@type': 'ListItem', position: 3, name: sol.name[locale] },
+      ],
+    },
+  ]}
+>
   <PageHero title={sol.title[locale]} intro={sol.body[locale]} crumb={{ label: s.title, href: href('/solutions/') }}>
     <div class="mt-8 flex flex-wrap gap-3">
       {sol.landing && <a href={href(sol.landing.href)} class="btn-sun">{sol.landing.label[locale]}</a>}
