@@ -16,7 +16,7 @@ const locale = localeFromParam(Astro.params.lang)!;
 const a = t(locale).about;
 ---
 
-<Base locale={locale} path="/about/" title={a.metaTitle} description={a.description}>
+<Base locale={locale} path="/about/" title={a.metaTitle} description={a.description} jsonLd={{ '@context': 'https://schema.org', '@type': 'AboutPage', name: a.metaTitle, about: { '@id': 'https://www.pasarmikro.id/#organization' } }}>
   <PageHero title={a.heroTitle} highlight={a.heroHighlight} intro={a.heroBody} image={teamImg} imageAlt="The PasarMIKRO team" />
 
   <section class="bg-mist py-16 lg:py-24">

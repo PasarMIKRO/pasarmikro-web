@@ -185,7 +185,8 @@
     "emailLabel": "Email",
     "whatsappLabel": "WhatsApp",
     "phoneLabel": "Phone",
-    "office": "Office"
+    "office": "Office",
+    "metaTitle": "Contact PasarMIKRO: sales, partnerships, EUDR"
   },
   "form": {
     "name": "Name",
@@ -290,14 +291,15 @@
   },
   "team": {
     "title": "Our team",
-    "description": "The people behind PasarMIKRO, in Jakarta and in the field.",
+    "description": "Meet the PasarMIKRO team in Jakarta and the field: product, engineering, field operations, risk and trade finance for Indonesian smallholder supply chains.",
     "highlight": "The people behind PasarMIKRO",
     "intro": "Product, finance, field operations and partnerships, working from Jakarta and across Indonesia’s agri regions.",
     "empty": "The team list is being updated.",
     "joinTitle": "Want to work with us?",
     "joinBody": "See the roles we are hiring for.",
     "joinCta": "See open roles",
-    "linkedin": "LinkedIn profile of"
+    "linkedin": "LinkedIn profile of",
+    "metaTitle": "Our team: the people behind PasarMIKRO"
   },
   "careers": {
     "title": "Careers",
@@ -313,17 +315,19 @@
     "back": "All open roles",
     "lifeTitle": "Life at PasarMIKRO",
     "lifeBody": "What working here looks like, from team events to field visits.",
-    "lifeCta": "See life at PasarMIKRO"
+    "lifeCta": "See life at PasarMIKRO",
+    "metaTitle": "Careers at PasarMIKRO: agri-fintech jobs in Jakarta"
   },
   "life": {
     "title": "Life at PasarMIKRO",
-    "description": "Team events, field visits and moments from the people of PasarMIKRO.",
+    "description": "Team events, field visits and everyday moments from the people of PasarMIKRO, working with smallholder farmers and traders across Indonesia.",
     "highlight": "Team, events and field visits",
     "intro": "Moments from our team, in the office and out in the field.",
     "empty": "There are no stories here yet.",
     "back": "Life at PasarMIKRO",
     "gallery": "Photos",
-    "photo": "Photo"
+    "photo": "Photo",
+    "metaTitle": "Life at PasarMIKRO: team events and field visits"
   },
   "impact": {
     "title": "Our impact",

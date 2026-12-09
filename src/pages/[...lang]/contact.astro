@@ -15,7 +15,7 @@ const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(d
 const link = 'inline-flex min-h-11 items-center font-semibold text-brand-600 hover:underline';
 ---
 
-<Base locale={locale} path="/contact/" title={c.title} description={c.description}>
+<Base locale={locale} path="/contact/" title={c.metaTitle} description={c.description} jsonLd={{ '@context': 'https://schema.org', '@type': 'ContactPage', name: c.metaTitle, about: { '@id': 'https://www.pasarmikro.id/#organization' } }}>
   <PageHero title={c.heroTitle} highlight={c.highlight} intro={c.heroBody} compact />
 
   <section class="bg-mist py-12 lg:py-20">

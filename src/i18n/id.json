@@ -185,7 +185,8 @@
     "emailLabel": "Email",
     "whatsappLabel": "WhatsApp",
     "phoneLabel": "Telepon",
-    "office": "Kantor"
+    "office": "Kantor",
+    "metaTitle": "Hubungi PasarMIKRO: penjualan, kemitraan, EUDR"
   },
   "form": {
     "name": "Nama",
@@ -290,14 +291,15 @@
   },
   "team": {
     "title": "Tim kami",
-    "description": "Orang-orang di balik PasarMIKRO, di Jakarta dan di lapangan.",
+    "description": "Kenali tim PasarMIKRO di Jakarta dan di lapangan: produk, teknologi, operasional lapangan, risiko, dan pembiayaan dagang untuk rantai pasok petani kecil.",
     "highlight": "Orang-orang di balik PasarMIKRO",
     "intro": "Produk, keuangan, operasional lapangan, dan kemitraan, bekerja dari Jakarta dan di berbagai sentra agri Indonesia.",
     "empty": "Daftar tim sedang diperbarui.",
     "joinTitle": "Ingin bekerja bersama kami?",
     "joinBody": "Lihat peran yang sedang kami buka.",
     "joinCta": "Lihat lowongan",
-    "linkedin": "Profil LinkedIn"
+    "linkedin": "Profil LinkedIn",
+    "metaTitle": "Tim kami: orang-orang di balik PasarMIKRO"
   },
   "careers": {
     "title": "Karier",
@@ -313,17 +315,19 @@
     "back": "Semua lowongan",
     "lifeTitle": "Kehidupan di PasarMIKRO",
     "lifeBody": "Seperti apa bekerja di sini, dari acara tim hingga kunjungan lapangan.",
-    "lifeCta": "Lihat kehidupan di PasarMIKRO"
+    "lifeCta": "Lihat kehidupan di PasarMIKRO",
+    "metaTitle": "Karier di PasarMIKRO: lowongan agri-fintech Jakarta"
   },
   "life": {
     "title": "Kehidupan di PasarMIKRO",
-    "description": "Acara tim, kunjungan lapangan, dan momen dari orang-orang PasarMIKRO.",
+    "description": "Acara tim, kunjungan lapangan, dan momen sehari-hari dari orang-orang PasarMIKRO yang bekerja bersama petani dan pedagang kecil di seluruh Indonesia.",
     "highlight": "Tim, acara, dan kunjungan lapangan",
     "intro": "Momen dari tim kami, di kantor dan di lapangan.",
     "empty": "Belum ada cerita di sini.",
     "back": "Kehidupan di PasarMIKRO",
     "gallery": "Foto",
-    "photo": "Foto"
+    "photo": "Foto",
+    "metaTitle": "Kehidupan di PasarMIKRO: acara tim dan lapangan"
   },
   "impact": {
     "title": "Dampak kami",

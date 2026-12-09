@@ -1,11 +1,11 @@
 {
   "traders": {
     "en": {
-      "title": "Talangin: Trade Credit for Agricultural Commodity Traders",
+      "title": "Talangin: Trade Credit for Commodity Traders",
       "description": "Talangin pays your suppliers upfront, up to 75% of your buyer's purchase order. You reimburse PasarMIKRO when your buyer pays. Get a quote."
     },
     "id": {
-      "title": "Talangin: Kredit Dagang untuk Pedagang dan Pengolah Komoditas Pertanian",
+      "title": "Talangin: Kredit Dagang untuk Pedagang Komoditas",
       "description": "Talangin membayar pemasok Anda di muka, hingga 75% dari purchase order pembeli. Anda membayar kami setelah pembeli Anda membayar. Minta penawaran."
     }
   },

@@ -16,7 +16,7 @@ const c = d.careers;
 const openRoles = await getOpenRoles(locale);
 ---
 
-<Base locale={locale} path="/career/" title={c.title} description={c.description}>
+<Base locale={locale} path="/career/" title={c.metaTitle} description={c.description}>
   <PageHero title={c.title} highlight={c.highlight} intro={c.intro} image={teamImg} imageAlt="The PasarMIKRO team" />
 
   <section class="bg-mist py-12 lg:py-16">

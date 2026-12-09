@@ -6,6 +6,7 @@ import EmptyState from '../../components/EmptyState.astro';
 import LinkedInLink from '../../components/LinkedInLink.astro';
 import { localeFromParam, localePath, localeStaticPaths, t } from '../../i18n';
 import { getTeam } from '../../lib/content';
+import { site } from '../../lib/site';
 
 export const prerender = true;
 export const getStaticPaths = localeStaticPaths;
@@ -29,7 +30,22 @@ const initials = (name: string) =>
     .join('');
 ---
 
-<Base locale={locale} path="/team/" title={tm.title} description={tm.description}>
+<Base
+  locale={locale}
+  path="/team/"
+  title={tm.metaTitle}
+  description={tm.description}
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: tm.title,
+    itemListElement: members.map((m, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: { '@type': 'Person', name: m.data.name, jobTitle: m.data.role, worksFor: { '@id': `${site.url}/#organization` }, sameAs: m.data.linkedin },
+    })),
+  }}
+>
   <PageHero title={tm.title} highlight={tm.highlight} intro={tm.intro} compact />
 
   <section class="bg-mist py-12 lg:py-16">

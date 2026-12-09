@@ -41,7 +41,7 @@ const articleLd = {
   description: post.seoDescription ?? post.excerpt,
   datePublished: post.publishedAt.toISOString(),
   author: { '@type': 'Organization', name: post.author || site.name },
-  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+  publisher: { '@id': `${site.url}/#organization` },
   image: cover || undefined,
   inLanguage: locale,
   mainEntityOfPage: new URL(localePath(locale, path), site.url).href,
@@ -56,7 +56,18 @@ const articleLd = {
   image={cover || undefined}
   translated={translated}
   switchPath={translated ? path : base}
-  jsonLd={articleLd}
+  jsonLd={[
+    articleLd,
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: t(locale).nav.home, item: new URL(localePath(locale, '/'), site.url).href },
+        { '@type': 'ListItem', position: 2, name: isCase ? t(locale).nav.caseStudies : t(locale).nav.insights, item: new URL(localePath(locale, base), site.url).href },
+        { '@type': 'ListItem', position: 3, name: post.title },
+      ],
+    },
+  ]}
 >
   <section class="panel-teal relative overflow-hidden">
     <Mark class="absolute -right-28 -bottom-24 w-[30rem] text-white/[0.07]" />
