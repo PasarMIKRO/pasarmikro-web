@@ -8,7 +8,7 @@
   },
   "nav": {
     "home": "Home",
-    "solutions": "Solutions",
+    "solutions": "Our solutions",
     "allSolutions": "All solutions",
     "eudr": "EUDR",
     "talangin": "Talangin",
@@ -27,7 +27,8 @@
     "contact": "Contact us",
     "menu": "Menu",
     "close": "Close",
-    "language": "Language"
+    "language": "Language",
+    "impactOverview": "Our impact"
   },
   "footer": {
     "blurb": "PasarMIKRO connects Indonesian farmers, traders and cooperatives with the companies that buy from them, on one platform for trade, finance and traceability.",

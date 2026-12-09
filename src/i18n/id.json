@@ -8,7 +8,7 @@
   },
   "nav": {
     "home": "Beranda",
-    "solutions": "Solusi",
+    "solutions": "Solusi kami",
     "allSolutions": "Semua solusi",
     "eudr": "EUDR",
     "talangin": "Talangin",
@@ -27,7 +27,8 @@
     "contact": "Hubungi kami",
     "menu": "Menu",
     "close": "Tutup",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "impactOverview": "Dampak kami"
   },
   "footer": {
     "blurb": "PasarMIKRO menghubungkan petani, pedagang, dan koperasi Indonesia dengan perusahaan yang membeli dari mereka, dalam satu platform untuk perdagangan, pembiayaan, dan ketertelusuran.",

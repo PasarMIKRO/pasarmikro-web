@@ -28,14 +28,13 @@ const groups = [
       link(embeddedInsurance.name[locale], embeddedInsurance.href, embeddedInsurance.summary[locale]),
     ],
   },
-  { label: d.eudr, overview: null, items: [link(d.eudr, '/eudr/')] },
-  { label: d.talangin, overview: null, items: [link(d.talanginTraders, '/talangin/'), link(d.talanginBuyers, '/talangin/buyers/')] },
-  { label: d.impact, overview: null, items: [link(d.impact, '/impact/')] },
   {
-    label: d.resources,
+    label: d.impact,
     overview: null,
-    items: [link(d.caseStudies, '/case-studies/'), link(d.insights, '/insights/'), link(d.faq, '/faq/')],
+    items: [link(d.impactOverview, '/impact/'), link(d.caseStudies, '/case-studies/'), link(d.insights, '/insights/'), link(d.faq, '/faq/')],
   },
+  { label: d.talangin, overview: null, items: [link(d.talanginTraders, '/talangin/'), link(d.talanginBuyers, '/talangin/buyers/')] },
+  { label: d.eudr, overview: null, items: [link(d.eudr, '/eudr/')] },
   { label: d.company, overview: null, items: [link(d.about, '/about/'), link(d.team, '/team/'), link(d.careers, '/career/'), link(d.life, '/life-at-pasarmikro/')] },
 ]
   .map((g) => ({ ...g, overview: g.overview && isLive(g.overview.path) ? g.overview : null, items: g.items.filter((i) => isLive(i.path)) }))
