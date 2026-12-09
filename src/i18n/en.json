@@ -9,7 +9,7 @@
   "nav": {
     "home": "Home",
     "solutions": "Our solutions",
-    "allSolutions": "All solutions",
+    "allSolutions": "See all solutions",
     "eudr": "EUDR",
     "talangin": "Talangin",
     "talanginTraders": "For traders",
@@ -160,7 +160,7 @@
   },
   "solutions": {
     "title": "Solutions",
-    "description": "Trade finance, trusted trade, risk checks, field verification, insurance, traceability programs and Mikro ERP for Indonesian smallholder supply chains.",
+    "description": "Trade finance, secure escrow payments, risk checks, field verification, insurance, traceability programs and Mikro ERP for Indonesian smallholder supply chains.",
     "heroTitle": "One platform for smallholder trade, finance and traceability",
     "highlight": "Eight services, one set of records",
     "featuredTitle": "All services",

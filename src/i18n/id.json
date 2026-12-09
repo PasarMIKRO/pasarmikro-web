@@ -9,7 +9,7 @@
   "nav": {
     "home": "Beranda",
     "solutions": "Solusi kami",
-    "allSolutions": "Semua solusi",
+    "allSolutions": "Lihat semua solusi",
     "eudr": "EUDR",
     "talangin": "Talangin",
     "talanginTraders": "Untuk pedagang",
@@ -160,7 +160,7 @@
   },
   "solutions": {
     "title": "Solusi",
-    "description": "Pembiayaan dagang, perdagangan tepercaya, cek risiko, verifikasi lapangan, asuransi, program ketertelusuran, dan Mikro ERP untuk petani kecil.",
+    "description": "Pembiayaan dagang, pembayaran aman (escrow), cek risiko, verifikasi lapangan, asuransi, program ketertelusuran, dan Mikro ERP untuk petani kecil.",
     "heroTitle": "Satu platform untuk perdagangan, pembiayaan, dan ketertelusuran petani kecil",
     "highlight": "Delapan layanan, satu catatan",
     "featuredTitle": "Semua layanan",

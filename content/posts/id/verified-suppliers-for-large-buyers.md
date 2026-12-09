@@ -33,7 +33,7 @@ Momen seperti itu, pembeli yang dikejar tenggat berhadapan dengan pemasok tanpa 
 PasarMIKRO memberi pembeli besar dan offtaker akses langsung ke jaringan pemasok pertanian yang sudah tervalidasi, didukung infrastruktur dagang digital yang membuat setiap langkah transparan:
 
 - **Validasi sebelum transaksi pertama.** Pembeli dan pemasok divalidasi sebelum mereka berdagang satu sama lain.
-- **Transaksi yang terlindungi.** Escrow dan alat bukti transaksi untuk setiap transaksi, bagian dari alur [perdagangan tepercaya](/id/solutions/trusted-trade/) kami.
+- **Transaksi yang terlindungi.** Escrow dan alat bukti transaksi untuk setiap transaksi, bagian dari layanan [pembayaran aman (escrow)](/id/solutions/trusted-trade/) kami.
 - **Pencocokan kredit.** Pencocokan kredit secara real-time berdasarkan perilaku transaksi yang sebenarnya.
 - **Asuransi terintegrasi.** [Asuransi dagang](/id/solutions/trade-insurance/) sudah termasuk, sehingga tidak ada pihak, dan tidak ada pengadaan, yang dibiarkan tanpa perlindungan.
 - **Alur kerja digital.** Perdagangan berjalan secara digital untuk beras, kopi, jagung, tuna, serat alam, dan komoditas lainnya.

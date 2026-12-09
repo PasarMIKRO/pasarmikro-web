@@ -33,7 +33,7 @@ That moment, a buyer with a deadline facing a supplier with no records, is the r
 PasarMIKRO gives large buyers and off-takers direct access to a validated network of agri suppliers, backed by digital trade infrastructure that brings transparency to every step:
 
 - **Validation before the first deal.** Buyers and suppliers are validated before they trade with each other.
-- **Protected transactions.** Escrow and proof-of-trade tools for every transaction, part of our [trusted trade](/solutions/trusted-trade/) workflows.
+- **Protected transactions.** Escrow and proof-of-trade tools for every transaction, part of our [secure payments (escrow)](/solutions/trusted-trade/) service.
 - **Credit matching.** Real-time credit matching based on actual transaction behavior.
 - **Embedded insurance.** [Trade insurance](/solutions/trade-insurance/) is built in, so neither side, and no procurement, is left exposed.
 - **Digital workflows.** Trade runs digitally across rice, coffee, corn, tuna, natural fibre and more.

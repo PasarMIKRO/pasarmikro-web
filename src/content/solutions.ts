@@ -89,12 +89,12 @@ export const solutions: Solution[] = [
   },
   {
     slug: 'trusted-trade',
-    seoTitle: { en: 'Trusted trade and escrow for agri commodities', id: 'Transaksi komoditas aman dengan escrow' },
-    name: { en: 'Trusted trade', id: 'Perdagangan tepercaya' },
-    title: { en: 'Trusted trade facilitation', id: 'Fasilitasi perdagangan tepercaya' },
+    seoTitle: { en: 'Secure escrow payments for agri commodity trade', id: 'Pembayaran aman (escrow) untuk dagang komoditas' },
+    name: { en: 'Secure payments (escrow)', id: 'Pembayaran aman (escrow)' },
+    title: { en: 'Secure payments (escrow) for every trade', id: 'Pembayaran aman (escrow) untuk setiap transaksi' },
     summary: {
-      en: 'Secure, transparent workflows from deal confirmation to settlement.',
-      id: 'Alur kerja yang aman dan transparan dari konfirmasi kesepakatan hingga penyelesaian.',
+      en: 'The buyer’s payment is held safely until the goods are delivered and checked, then released to the seller.',
+      id: 'Pembayaran pembeli disimpan dengan aman sampai barang diterima dan diperiksa, lalu diteruskan ke penjual.',
     },
     body: {
       en: 'Core digital infrastructure that lets informal traders and supply-chain actors transact with confidence in fulfilment, payment and traceability.',
