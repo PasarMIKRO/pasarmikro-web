@@ -1,53 +1,77 @@
 ---
-import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import PageHero from '../../../components/PageHero.astro';
 import ApplyForm from '../../../components/ApplyForm.astro';
 import { localeFromParam, localePath, t } from '../../../i18n';
-import { localizedEntry } from '../../../lib/content';
+import { getOpenJob } from '../../../lib/jobs';
 import { site } from '../../../lib/site';
 
-// Server-rendered so the form can show the ?sent / ?error result after a no-JavaScript submit.
+// Server-rendered: the job comes from the CRM (cached a few minutes), and the form shows the ?sent / ?error result
+// after a no-JavaScript submit.
 const locale = localeFromParam(Astro.params.lang);
-const found = locale && Astro.params.slug ? await localizedEntry('careers', locale, Astro.params.slug) : null;
-// Closed roles 404, so old links do not lead to a form that cannot be submitted.
-if (!locale || !found || !found.entry.data.open) return Astro.rewrite('/404');
+const slug = Astro.params.slug ?? '';
+const job = locale ? await getOpenJob(locale, slug).catch(() => null) : null;
+// Closed or unknown jobs 404, so old links do not lead to a form that cannot be submitted.
+if (!locale || !job) return Astro.rewrite('/404');
 
-const { entry, translated } = found;
-const role = entry.data;
-const { Content } = await render(entry);
 const c = t(locale).careers;
-const path = `/career/${Astro.params.slug}/`;
+const path = `/career/${slug}/`;
+const foreign = job.locale !== locale ? job.locale : undefined;
+const sections = [
+  [c.duties, job.duties],
+  [c.requirements, job.requirements],
+  [c.offer, job.offer],
+] as const;
 
+const description = [job.about, ...sections.flatMap(([h, items]) => (items.length ? [`${h}: ${items.join('; ')}`] : []))].filter(Boolean).join('\n');
 const jobLd = {
   '@context': 'https://schema.org',
   '@type': 'JobPosting',
-  title: role.title,
-  description: entry.rendered?.html || role.title,
-  datePosted: role.postedAt.toISOString().slice(0, 10),
-  employmentType: { 'Full-time': 'FULL_TIME', 'Part-time': 'PART_TIME', Contract: 'CONTRACTOR', Internship: 'INTERN' }[role.employmentType],
+  title: job.title,
+  description,
+  datePosted: job.postedAt ?? undefined,
+  validThrough: job.closesAt ?? undefined,
+  employmentType: { 'Full-time': 'FULL_TIME', 'Part-time': 'PART_TIME', Contract: 'CONTRACTOR', Internship: 'INTERN' }[job.employmentType],
   hiringOrganization: { '@type': 'Organization', name: site.legalName, sameAs: site.url },
-  jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: role.location, addressCountry: 'ID' } },
+  jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: job.location, addressCountry: 'ID' } },
 };
+const day = (d: string) => new Date(`${d}T00:00:00+07:00`).toLocaleDateString(locale === 'id' ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 
-<Base locale={locale} path={path} title={role.title} description={`${c.title}: ${role.title}, ${role.location}`} translated={translated} switchPath={translated ? path : '/career/'} jsonLd={jobLd}>
-  <PageHero title={role.title} crumb={{ label: c.back, href: localePath(locale, '/career/') }} compact>
+<Base locale={locale} path={path} title={job.title} description={`${c.title}: ${job.title}, ${job.location}`} translated={true} switchPath={path} jsonLd={jobLd}>
+  <PageHero title={job.title} crumb={{ label: c.back, href: localePath(locale, '/career/') }} compact>
     <p class="mt-4 flex flex-wrap gap-2 text-sm">
-      <span class="rounded-full bg-white/15 px-3 py-1 font-medium">{c.location}: {role.location}</span>
-      <span class="rounded-full bg-white/15 px-3 py-1 font-medium">{c.type}: {role.employmentType}</span>
+      <span class="rounded-full bg-white/15 px-3 py-1 font-medium">{c.location}: {job.location}</span>
+      <span class="rounded-full bg-white/15 px-3 py-1 font-medium">{c.type}: {job.employmentType}</span>
+      {job.closesAt && <span class="rounded-full bg-white/15 px-3 py-1 font-medium">{c.closes}: {day(job.closesAt)}</span>}
     </p>
   </PageHero>
 
   <section class="bg-mist py-12 lg:py-16">
     <div class="container-page grid gap-6 lg:grid-cols-[1.2fr_1fr]">
-      <div class="rounded-card bg-white p-6 sm:p-10">
-        <div class="prose-body"><Content /></div>
+      <div class="rounded-card bg-white p-6 sm:p-10" lang={foreign}>
+        <div class="prose-body">
+          {job.about.split(/\n{2,}/).map((p) => <p>{p}</p>)}
+          {
+            sections.map(([heading, items]) =>
+              items.length ? (
+                <>
+                  <h2>{heading}</h2>
+                  <ul>
+                    {items.map((item) => (
+                      <li>{item}</li>
+                    ))}
+                  </ul>
+                </>
+              ) : null,
+            )
+          }
+        </div>
       </div>
       <div class="self-start rounded-card bg-white p-4 sm:p-8">
         <h2 class="text-xl font-bold">{c.applyTitle}</h2>
         <div class="mt-6">
-          <ApplyForm locale={locale} roleSlug={Astro.params.slug!} />
+          <ApplyForm locale={locale} roleSlug={slug} />
         </div>
       </div>
     </div>

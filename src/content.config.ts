@@ -53,17 +53,6 @@ const faq = defineCollection({
   schema: z.object({ question: text(200), order, draft: z.boolean().default(false) }),
 });
 
-const careers = defineCollection({
-  loader: files('careers'),
-  schema: z.object({
-    title: text(100),
-    location: text(80),
-    employmentType: z.enum(['Full-time', 'Part-time', 'Contract', 'Internship']),
-    open: z.boolean().default(true),
-    postedAt: z.coerce.date(),
-  }),
-});
-
 const life = defineCollection({
   loader: files('life'),
   schema: ({ image }) =>
@@ -143,4 +132,4 @@ const regions = defineCollection({
   schema: z.object({ name: both(text(40)), order }),
 });
 
-export const collections = { slides, posts, faq, careers, life, team, testimonials, impact, commodities, growth, regions };
+export const collections = { slides, posts, faq, life, team, testimonials, impact, commodities, growth, regions };

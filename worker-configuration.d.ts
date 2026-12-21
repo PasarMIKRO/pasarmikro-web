@@ -3,14 +3,10 @@
 // Runtime types generated with workerd@1.20261023.1 2026-10-19 global_fetch_strictly_public
 interface __BaseEnv_Env {
 	ASSETS: Fetcher;
-	LARK_APP_ID: "cli_aa6bfb6db238df00";
-	LARK_BASE_TOKEN: "CHdPb3wwna6RfGsHOrVl6Bm4gJm";
-	LARK_TABLE_CONTACT: "tblGBBpPtmmKdaRP";
-	LARK_TABLE_EUDR: "tblWdn3yt34nceWu";
-	LARK_TABLE_APPLICATIONS: "tblBwSzy2mYQZ2hB";
 	TURNSTILE_SITE_KEY: string;
+	CRM_URL: string;
 	TURNSTILE_SECRET: string;
-	LARK_APP_SECRET: string;
+	CRM_FORM_SECRET: string;
 }
 declare namespace Cloudflare {
 	interface GlobalProps {
@@ -23,7 +19,7 @@ type StringifyValues<EnvType extends Record<string, unknown>> = {
 	[Binding in keyof EnvType]: EnvType[Binding] extends string ? EnvType[Binding] : string;
 };
 declare namespace NodeJS {
-	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "LARK_APP_ID" | "LARK_BASE_TOKEN" | "LARK_TABLE_CONTACT" | "LARK_TABLE_EUDR" | "LARK_TABLE_APPLICATIONS" | "TURNSTILE_SITE_KEY" | "TURNSTILE_SECRET" | "LARK_APP_SECRET">> {}
+	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "TURNSTILE_SITE_KEY" | "CRM_URL" | "TURNSTILE_SECRET" | "CRM_FORM_SECRET">> {}
 }
 declare module "*.txt" {
 	const value: string;

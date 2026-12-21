@@ -161,6 +161,14 @@
     "companyOptional": "Perusahaan (opsional)",
     "email": "Email",
     "phone": "WhatsApp atau telepon (opsional)",
+    "topic": "Tentang apa pesan Anda?",
+    "topics": {
+      "sales": "Kemitraan atau pembelian dari PasarMIKRO",
+      "careers": "Pertanyaan karier",
+      "media": "Media atau pers",
+      "support": "Bantuan aplikasi atau akun",
+      "other": "Lainnya"
+    },
     "message": "Pesan",
     "messageHint": "Komoditas, volume, dan wilayah apa yang Anda tangani?",
     "commodity": "Komoditas",
@@ -261,7 +269,12 @@
     "back": "Semua lowongan",
     "lifeTitle": "Kehidupan di PasarMIKRO",
     "lifeBody": "Seperti apa bekerja di sini, dari acara tim hingga kunjungan lapangan.",
-    "lifeCta": "Lihat kehidupan di PasarMIKRO"
+    "lifeCta": "Lihat kehidupan di PasarMIKRO",
+    "duties": "Yang akan Anda kerjakan",
+    "requirements": "Yang kami cari",
+    "offer": "Yang kami tawarkan",
+    "closes": "Lamar sebelum",
+    "unavailable": "Lowongan belum bisa dimuat. Coba lagi beberapa menit lagi, atau kirim CV Anda ke"
   },
   "life": {
     "title": "Kehidupan di PasarMIKRO",

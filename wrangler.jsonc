@@ -15,15 +15,12 @@
 	// Only served on www.pasarmikro.id, not on a workers.dev address.
 	"workers_dev": false,
 	"preview_urls": false,
-	// Secrets (npx wrangler secret put ...): TURNSTILE_SECRET and LARK_APP_SECRET.
-	// Form submissions are saved to the Lark Base below, one table per form (README, "Deploy to Cloudflare").
+	// Secrets (npx wrangler secret put ...): TURNSTILE_SECRET and CRM_FORM_SECRET.
+	// Every form is sent, signed with CRM_FORM_SECRET, to the PasarMIKRO CRM at CRM_URL, and open jobs are read from it
+	// (README, "Deploy to Cloudflare"). CRM_URL must be the CRM's public HTTPS address (global_fetch_strictly_public).
 	"vars": {
 		"TURNSTILE_SITE_KEY": "0x4AAAAAAFo9WRPUWkMSMbqh",
-		"LARK_APP_ID": "cli_aa6bfb6db238df00",
-		"LARK_BASE_TOKEN": "CHdPb3wwna6RfGsHOrVl6Bm4gJm",
-		"LARK_TABLE_CONTACT": "tblGBBpPtmmKdaRP",
-		"LARK_TABLE_EUDR": "tblWdn3yt34nceWu",
-		"LARK_TABLE_APPLICATIONS": "tblBwSzy2mYQZ2hB"
+		"CRM_URL": "https://bromo.pasarmikro.id"
 	},
 	"observability": {
 		"enabled": true

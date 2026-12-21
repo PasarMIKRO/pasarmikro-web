@@ -73,10 +73,20 @@ const label = 'block text-sm font-medium';
         </label>
       </>
     ) : (
+      <>
+        <label class:list={[label, 'sm:col-span-2']}>
+          {f.topic}
+          <select name="topic" required class={field}>
+            {Object.entries(f.topics).map(([value, text]) => (
+              <option value={value}>{text}</option>
+            ))}
+          </select>
+        </label>
       <label class:list={[label, 'sm:col-span-2']}>
         {f.message}
         <textarea name="message" required maxlength="5000" rows="5" placeholder={f.messageHint} class={field} />
       </label>
+      </>
     )
   }
 

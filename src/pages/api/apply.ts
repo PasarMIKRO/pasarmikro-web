@@ -1,12 +1,11 @@
 import type { APIRoute } from 'astro';
-import { getRole } from '../../lib/content';
-import { applicationRecord, applySchema, bodyTooLarge, hasCvSignature, isValidCv, MAX_APPLY_BYTES, safeReturnPath } from '../../lib/forms';
-import { saveToBase } from '../../lib/lark';
+import { sendToCrm, submissionId } from '../../lib/crm';
+import { applicationPayload, applySchema, bodyTooLarge, hasCvSignature, isValidCv, MAX_APPLY_BYTES, safeReturnPath } from '../../lib/forms';
 import { verifyTurnstile } from '../../lib/turnstile';
 
 type Failure = 'verification' | 'invalid' | 'cv' | 'closed' | 'server';
 
-// Job application form on /career/<slug>/. The application is saved to the Base with the CV file attached.
+// Job application form on /career/<slug>/. Sent to the CRM with the CV, where it becomes an applicant on the job.
 export const POST: APIRoute = async ({ request, clientAddress, redirect }) => {
   const wantsJson = request.headers.get('accept')?.includes('application/json') ?? false;
   if (bodyTooLarge(request, MAX_APPLY_BYTES)) {
@@ -32,8 +31,10 @@ export const POST: APIRoute = async ({ request, clientAddress, redirect }) => {
   if (!parsed.success) return respond(400, 'invalid');
   const app = parsed.data;
 
-  const role = await getRole(app.locale, app.roleSlug);
-  if (!role?.open) return respond(409, 'closed');
-
-  return (await saveToBase('applications', applicationRecord(app, role.title), cv)) ? respond(200) : respond(502, 'server');
+  // The CRM checks that the job is still open (409 'closed' when it is not).
+  const result = await sendToCrm(applicationPayload(app, submissionId(), back), cv);
+  if (result === 'ok') return respond(200);
+  if (result === 'closed') return respond(409, 'closed');
+  if (result === 'cv') return respond(400, 'cv');
+  return respond(502, 'server');
 };

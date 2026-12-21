@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
-import { bodyTooLarge, contactRecord, contactSchema, MAX_CONTACT_BYTES, safeReturnPath } from '../../lib/forms';
-import { saveToBase } from '../../lib/lark';
+import { sendToCrm, submissionId } from '../../lib/crm';
+import { bodyTooLarge, contactPayload, contactSchema, MAX_CONTACT_BYTES, safeReturnPath } from '../../lib/forms';
 import { verifyTurnstile } from '../../lib/turnstile';
 
-// Public form endpoint for /contact/ and the EUDR page. JS clients get JSON; plain form posts get a 303 back.
+// Public form endpoint for /contact/, EUDR, Talangin and embedded insurance; each is sent to the CRM. JS clients get JSON; plain form posts get a 303 back.
 export const POST: APIRoute = async ({ request, clientAddress, redirect }) => {
   const wantsJson = request.headers.get('accept')?.includes('application/json') ?? false;
   if (bodyTooLarge(request, MAX_CONTACT_BYTES)) {
@@ -25,7 +25,7 @@ export const POST: APIRoute = async ({ request, clientAddress, redirect }) => {
   const parsed = contactSchema.safeParse(Object.fromEntries(form));
   if (!parsed.success) return respond(400, 'invalid');
 
-  // The Base is the only copy of the message, so the visitor only sees "sent" once the row is saved.
-  const { table, fields } = contactRecord(parsed.data);
-  return (await saveToBase(table, fields)) ? respond(200) : respond(502, 'server');
+  // The CRM is the only copy of the message, so the visitor only sees "sent" once the CRM has it.
+  const result = await sendToCrm(contactPayload(parsed.data, submissionId(), back));
+  return result === 'ok' ? respond(200) : respond(502, 'server');
 };

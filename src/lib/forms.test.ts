@@ -2,10 +2,10 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  applicationRecord,
+  applicationPayload,
   applySchema,
   bodyTooLarge,
-  contactRecord,
+  contactPayload,
   contactSchema,
   CV_MAX_BYTES,
   hasCvSignature,
@@ -17,7 +17,7 @@ const base = { locale: 'en', name: 'Test Person', email: 'person@example.com' };
 
 describe('contactSchema', () => {
   it('accepts a contact message and blanks empty optionals', () => {
-    const r = contactSchema.parse({ ...base, source: 'contact', message: 'Hello', company: '', phone: '' });
+    const r = contactSchema.parse({ ...base, source: 'contact', topic: 'media', message: 'Hello', company: '', phone: '' });
     expect(r).toMatchObject({ company: null, phone: null });
   });
 
@@ -26,12 +26,14 @@ describe('contactSchema', () => {
   });
 
   it.each([
-    ['missing message', { ...base, source: 'contact' }],
-    ['bad email', { ...base, source: 'contact', message: 'Hi', email: 'nope' }],
+    ['missing message', { ...base, source: 'contact', topic: 'sales' }],
+    ['missing topic', { ...base, source: 'contact', message: 'Hi' }],
+    ['unknown topic', { ...base, source: 'contact', topic: 'admin', message: 'Hi' }],
+    ['bad email', { ...base, source: 'contact', topic: 'sales', message: 'Hi', email: 'nope' }],
     ['EUDR without company', { ...base, source: 'eudr', commodity: 'coffee', role: 'exporter' }],
     ['unknown commodity', { ...base, source: 'eudr', company: 'X', commodity: 'tea', role: 'exporter' }],
     ['unknown source', { ...base, source: 'admin', message: 'Hi' }],
-    ['unknown locale', { ...base, source: 'contact', message: 'Hi', locale: 'fr' }],
+    ['unknown locale', { ...base, source: 'contact', topic: 'sales', message: 'Hi', locale: 'fr' }],
   ])('rejects %s', (_, input) => {
     expect(contactSchema.safeParse(input).success).toBe(false);
   });
@@ -65,25 +67,52 @@ describe('write handlers', () => {
   });
 });
 
-describe('contactRecord', () => {
-  it('saves a contact message to the contact table without empty cells', () => {
-    const r = contactRecord(contactSchema.parse({ ...base, source: 'contact', message: 'Hello', company: '', phone: '' }));
-    expect(r).toEqual({ table: 'contact', fields: { Name: 'Test Person', Email: 'person@example.com', Language: 'English', Message: 'Hello' } });
+// What the CRM receives (api-rs/src/website.rs parse()): the same field names, English labels for choices.
+describe('contactPayload', () => {
+  it('sends a contact message with its topic and the page it came from', () => {
+    const r = contactPayload(contactSchema.parse({ ...base, source: 'contact', topic: 'sales', message: 'Hello', company: '', phone: '' }), 'abc12345', '/contact/');
+    expect(r).toEqual({
+      id: 'abc12345',
+      form: 'contact',
+      locale: 'en',
+      page: '/contact/',
+      topic: 'sales',
+      name: 'Test Person',
+      email: 'person@example.com',
+      phone: null,
+      company: null,
+      message: 'Hello',
+    });
   });
-  it('saves an EUDR sign-up with English option labels, whatever the page language', () => {
+  it('sends an EUDR sign-up with English option labels, whatever the page language', () => {
     const input = { ...base, locale: 'id', source: 'eudr', company: 'Kopi Co', commodity: 'both', role: 'eu-buyer', phone: '0812' };
-    expect(contactRecord(contactSchema.parse(input))).toEqual({
-      table: 'eudr',
-      fields: { Name: 'Test Person', Email: 'person@example.com', Phone: '0812', Language: 'Bahasa Indonesia', Company: 'Kopi Co', Commodity: 'Both', Role: 'EU buyer' },
+    expect(contactPayload(contactSchema.parse(input), 'abc12345', '/id/eudr/')).toMatchObject({
+      form: 'eudr',
+      locale: 'id',
+      company: 'Kopi Co',
+      commodity: 'Both',
+      role: 'EU buyer',
+      phone: '0812',
     });
   });
 });
 
-describe('applySchema and applicationRecord', () => {
+describe('applySchema and applicationPayload', () => {
   const ok = { roleSlug: 'field-officer', locale: 'id', name: 'Ani', email: 'ani@example.com' };
-  it('accepts a minimal application and leaves empty cells out', () => {
+  it('accepts a minimal application and sends nulls for what was left empty', () => {
     const app = applySchema.parse({ ...ok, phone: '', linkedinUrl: '', message: '' });
-    expect(applicationRecord(app, 'Field Officer')).toEqual({ Name: 'Ani', Role: 'Field Officer', Email: 'ani@example.com', Language: 'Bahasa Indonesia' });
+    expect(applicationPayload(app, 'abc12345', '/id/career/field-officer/')).toEqual({
+      id: 'abc12345',
+      form: 'application',
+      locale: 'id',
+      page: '/id/career/field-officer/',
+      jobSlug: 'field-officer',
+      name: 'Ani',
+      email: 'ani@example.com',
+      phone: null,
+      linkedin: null,
+      message: null,
+    });
   });
   it('only accepts https LinkedIn links', () => {
     expect(applySchema.safeParse({ ...ok, linkedinUrl: 'javascript:alert(1)' }).success).toBe(false);
@@ -141,17 +170,6 @@ describe('bodyTooLarge', () => {
   });
 });
 
-describe('formula answers', () => {
-  it('saves answers that a spreadsheet would run as plain text, and leaves phone numbers alone', () => {
-    const input = { ...base, source: 'contact', message: '=HYPERLINK("https://evil.example","x")', company: '@SUM(A1)', phone: '+62 812 3456' };
-    expect(contactRecord(contactSchema.parse(input)).fields).toMatchObject({
-      Message: `'=HYPERLINK("https://evil.example","x")`,
-      Company: "'@SUM(A1)",
-      Phone: '+62 812 3456',
-    });
-  });
-});
-
 describe('Talangin quote', () => {
   const quote = { source: 'talangin', locale: 'id', name: 'Budi', company: '', po: '500.000.000', commodity: 'coffee', term: '21' };
 
@@ -169,14 +187,10 @@ describe('Talangin quote', () => {
     expect(contactSchema.safeParse(input).success).toBe(false);
   });
 
-  it('saves to the Contact table with the quote in the message', () => {
-    const { table, fields } = contactRecord(contactSchema.parse({ ...quote, phone: '0812 3456 789', email: 'budi@kopi.id' }));
-    expect(table).toBe('contact');
-    expect(fields).toMatchObject({ Name: 'Budi', Phone: '0812 3456 789', Email: 'budi@kopi.id' });
-    expect(fields.Message).toContain('Buyer PO value: Rp 500.000.000');
-    expect(fields.Message).toContain('Buyer payment term: 21 days');
-    expect(fields.Message).toContain('(up to 75% of PO): Rp 375.000.000');
-    expect(fields).not.toHaveProperty('Company');
+  it('sends the PO value as a whole number of rupiah and the term in days (the CRM makes the deal value)', () => {
+    const r = contactPayload(contactSchema.parse({ ...quote, phone: '0812 3456 789', email: 'budi@kopi.id' }), 'abc12345', '/id/talangin/');
+    expect(r).toMatchObject({ form: 'talangin', name: 'Budi', phone: '0812 3456 789', email: 'budi@kopi.id', company: null });
+    expect(r).toMatchObject({ poValue: 500_000_000, termDays: 21, commodity: 'Coffee' });
   });
 });
 
@@ -196,15 +210,20 @@ describe('Embedded insurance enquiry', () => {
     expect(contactSchema.safeParse(input).success).toBe(false);
   });
 
-  it('saves to the Contact table with the role and interest in the message', () => {
-    const { table, fields } = contactRecord(
+  it('sends the role as its English label and the interest as the message', () => {
+    const r = contactPayload(
       contactSchema.parse({ ...base, role: 'programme', phone: '0812 3456 789', email: '', message: 'Rice, West Java' }),
+      'abc12345',
+      '/embedded-insurance/',
     );
-    expect(table).toBe('contact');
-    expect(fields).toMatchObject({ Name: 'Dewi', Phone: '0812 3456 789', Company: 'Asuransi X' });
-    expect(fields.Message).toContain('Embedded insurance enquiry');
-    expect(fields.Message).toContain('Role: Development programme, funder or government');
-    expect(fields.Message).toContain('Interest: Rice, West Java');
-    expect(fields).not.toHaveProperty('Email');
+    expect(r).toMatchObject({
+      form: 'insurance',
+      name: 'Dewi',
+      phone: '0812 3456 789',
+      email: null,
+      company: 'Asuransi X',
+      role: 'Development programme, funder or government',
+      message: 'Rice, West Java',
+    });
   });
 });

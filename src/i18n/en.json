@@ -161,6 +161,14 @@
     "companyOptional": "Company (optional)",
     "email": "Email",
     "phone": "WhatsApp or phone (optional)",
+    "topic": "What is this about?",
+    "topics": {
+      "sales": "Partnership or buying from PasarMIKRO",
+      "careers": "Careers question",
+      "media": "Media or press",
+      "support": "Help with the app or an account",
+      "other": "Something else"
+    },
     "message": "Message",
     "messageHint": "Which commodities, volumes and regions are you working with?",
     "commodity": "Commodity",
@@ -261,7 +269,12 @@
     "back": "All open roles",
     "lifeTitle": "Life at PasarMIKRO",
     "lifeBody": "What working here looks like, from team events to field visits.",
-    "lifeCta": "See life at PasarMIKRO"
+    "lifeCta": "See life at PasarMIKRO",
+    "duties": "What you will do",
+    "requirements": "What we're looking for",
+    "offer": "What we offer",
+    "closes": "Apply by",
+    "unavailable": "Open roles can't be loaded right now. Please try again in a few minutes, or send your CV to"
   },
   "life": {
     "title": "Life at PasarMIKRO",

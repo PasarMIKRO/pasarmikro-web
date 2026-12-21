@@ -1,6 +1,6 @@
 # PasarMIKRO website
 
-Astro 7 on Cloudflare Workers. Page content is Markdown in [`content/`](content/README.md), written by the team (with AI help) and checked by the build. Forms save to the team's Lark Base, protected by Cloudflare Turnstile. Design direction: [DESIGN.md](DESIGN.md).
+Astro 7 on Cloudflare Workers. Page content is Markdown in [`content/`](content/README.md), written by the team (with AI help) and checked by the build. Forms are sent to the PasarMIKRO CRM, protected by Cloudflare Turnstile, and open jobs come from the CRM. Design direction: [DESIGN.md](DESIGN.md).
 
 ## Deploy to Cloudflare
 
@@ -10,14 +10,11 @@ You need Node 24, a Cloudflare account, and `pasarmikro.id` added to that accoun
 
 1. **Log in to Cloudflare** from this folder: `npx wrangler login`.
 2. **Turnstile** (the bot check on every form): the widget for `www.pasarmikro.id` and `pasarmikro.id` is in the Cloudflare dashboard under Turnstile. Its **site key** is `TURNSTILE_SITE_KEY` in `wrangler.jsonc` (already set); its **secret key** is a secret (step 4). Local development uses Cloudflare's always-pass test keys from `.dev.vars`.
-3. **Lark** (where form submissions are saved). Already set up; check it if the forms fail:
-   - The app in `LARK_APP_ID` (`wrangler.jsonc`) has exactly two app (tenant) permissions in a published version: `base:record:create` and `docs:document.media:upload`.
-   - The app is added to the Base in `LARK_BASE_TOKEN` with **Can edit** (in the Base: "..." → Add document app).
-   - The Base has the tables `LARK_TABLE_CONTACT`, `LARK_TABLE_EUDR` and `LARK_TABLE_APPLICATIONS`. The website writes to columns by name, so renaming a column breaks that form.
+3. **CRM** (where every form goes, and where jobs are written). `CRM_URL` in `wrangler.jsonc` is the CRM's public HTTPS address. The Worker refuses private addresses (`global_fetch_strictly_public`), and only `/api/public/website/*` has to be reachable from the internet. Make one long random secret, for example `openssl rand -hex 32`. Set it as `WEBSITE_FORM_SECRET` on the CRM server (in its `.env`, then restart the API) and as `CRM_FORM_SECRET` here (step 4). The two must match, or every form fails with "something went wrong".
 4. **Secrets**: see the table below. Run each command and paste the value when asked.
 5. **Deploy**: `npm run deploy` (builds, then uploads the Worker).
 6. **Attach the domain**: Cloudflare dashboard → Workers & Pages → `pasarmikro-web` → Settings → Domains & Routes → Add → Custom domain → `www.pasarmikro.id`.
-7. **Check**: open https://www.pasarmikro.id/contact/, send a test message, and see the row appear in the Contact table. If it fails, `npx wrangler tail` shows the error.
+7. **Check**: open https://www.pasarmikro.id/contact/, send a test message with a topic other than Partnership, and see it under **Formulir Masuk → Umum** in the CRM. If it fails, `npx wrangler tail` shows the error (a 401 from the CRM means the two secrets differ).
 
 ### Secrets
 
@@ -26,9 +23,9 @@ Secrets live in Cloudflare, never in the repo. `npx wrangler secret list` shows 
 | Secret | Where to get it | Command |
 |---|---|---|
 | `TURNSTILE_SECRET` | Cloudflare dashboard → Turnstile → your widget → **Secret key** | `npx wrangler secret put TURNSTILE_SECRET` |
-| `LARK_APP_SECRET` | [Lark Developer Console](https://open.larksuite.com/app) → the app in `LARK_APP_ID` → Credentials & Basic Info → **App Secret** | `npx wrangler secret put LARK_APP_SECRET` |
+| `CRM_FORM_SECRET` | The CRM server's `WEBSITE_FORM_SECRET` (same value) | `npx wrangler secret put CRM_FORM_SECRET` |
 
-Everything else (Turnstile site key, Lark app ID, Base and table IDs) is not secret and lives under `vars` in `wrangler.jsonc`. For local development the same two secrets go in `.dev.vars` (see below). If you reset the Lark App Secret, update it in both places.
+Everything else (Turnstile site key, `CRM_URL`) is not secret and lives under `vars` in `wrangler.jsonc`. For local development they go in `.dev.vars` (see below). If you change the form secret, change it on the CRM and here together.
 
 ### Later deploys
 
@@ -48,7 +45,7 @@ cp .dev.vars.example .dev.vars
 npm run dev
 ```
 
-Open http://localhost:4321. With `LARK_APP_SECRET` empty, form submissions are printed in the terminal instead of saved. Restart `npm run dev` after adding a new content type or changing `src/content.config.ts`.
+Open http://localhost:4321. With `CRM_FORM_SECRET` empty, form submissions are printed in the terminal instead of sent, and the careers page shows no jobs unless `CRM_URL` points at a CRM (a local one works: `http://localhost:8080`). Restart `npm run dev` after adding a new content type or changing `src/content.config.ts`.
 
 - `npm run check`: type check, content schemas and content writing rules
 - `npm test`: unit tests
@@ -57,8 +54,9 @@ Open http://localhost:4321. With `LARK_APP_SECRET` empty, form submissions are p
 ## How it is built
 
 - Almost every page is generated at build time from `content/` and `src/`. A content change goes live when it is merged and deployed.
-- Server-rendered at request time: the two form endpoints (`/api/contact`, `/api/apply`), the contact page, open role pages (they show the form result) and the EUDR page (its early-joiner offer switches off by itself after 13 November 2026).
-- No database of its own. Each form saves a row to its table in the team's Lark Base (Contact, EUDR, Job Applications), with the applicant's CV attached. If Lark does not accept the row, the visitor sees an error and is asked to email instead.
+- Server-rendered at request time: the two form endpoints (`/api/contact`, `/api/apply`), the contact page, the careers pages (jobs from the CRM, cached 5 minutes; `/sitemap-careers.xml` lists them) and the EUDR page (its early-joiner offer switches off by itself after 13 November 2026).
+- No database of its own. Each form is sent, signed, to the CRM (`src/lib/crm.ts`). There, Talangin, EUDR, embedded insurance and contact messages on the Partnership topic become leads. Job applications become applicants on the job, with the CV. Other contact topics wait in Formulir Masuk. If the CRM does not accept a submission, the visitor sees an error and is asked to email instead.
+- Jobs are written in the CRM (Rekrutmen → Lowongan), in Bahasa Indonesia and English. Opening one there puts it on `/career/` within 5 minutes, and closing it takes it off.
 
 ## Languages
 

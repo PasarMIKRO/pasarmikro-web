@@ -5,7 +5,7 @@ import { defaultLocale, locales, t, type Locale } from '../i18n';
 // Long-text types live in content/<type>/<en|id>/<slug>.md; the id is "<locale>/<slug>".
 
 export type PostType = 'case-study' | 'insight' | 'news';
-type Localized = 'posts' | 'faq' | 'careers' | 'life';
+type Localized = 'posts' | 'faq' | 'life';
 
 /** Unprefixed listing path for a post type. */
 export const postBase = (type: PostType) => (type === 'case-study' ? '/case-studies/' : '/insights/');
@@ -87,19 +87,6 @@ export async function getFaqs(locale: Locale) {
 
 export async function getTeam() {
   return (await getCollection('team', (m) => m.data.active)).sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
-}
-
-export async function getOpenRoles(locale: Locale) {
-  return (await localized('careers', locale, (r) => r.data.open)).sort((a, b) => +b.data.postedAt - +a.data.postedAt);
-}
-
-/** An open or closed role by slug, in the requested language, falling back to any other one. */
-export async function getRole(locale: Locale, slug: string) {
-  for (const l of [locale, ...locales.filter((x) => x !== locale)]) {
-    const found = await localizedEntry('careers', l, slug);
-    if (found) return found.entry.data;
-  }
-  return null;
 }
 
 export async function getEvents(locale: Locale) {
