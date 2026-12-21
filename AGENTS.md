@@ -23,4 +23,4 @@ Consult these guides before working on related tasks:
 
 ## Website content
 
-Page content (slides, posts, FAQ, team, careers, life, testimonials, impact) is Markdown in `content/`. Before creating or editing any of it, read `content/README.md` and the `_RULES.md` of that content type, and run `npm run check` afterwards.
+Page content (slides, posts, FAQ, team, life, testimonials, impact) is Markdown in `content/`. Before creating or editing any of it, read `content/README.md` and the `_RULES.md` of that content type, and run `npm run check` afterwards.

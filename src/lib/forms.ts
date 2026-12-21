@@ -1,22 +1,12 @@
 import { z } from 'zod';
 import { locales, t, type Locale } from '../i18n';
+import type { CrmPayload } from './crm';
 
 const text = (max: number) => z.string().trim().max(max);
 const optional = (max: number) =>
   text(max)
     .optional()
     .transform((v) => v || null);
-
-// An answer that a spreadsheet would run as a formula once the Base is exported. Phone numbers (+62 ...) pass.
-const FORMULA = /^(=|@|[+-][^\d\s]|[\t\r])/;
-
-/** A Lark Base row keyed by column name; empty answers are left out so their cells stay blank. */
-const row = (fields: Record<string, string | null>) =>
-  Object.fromEntries(
-    Object.entries(fields)
-      .filter(([, v]) => v !== null)
-      .map(([k, v]) => [k, FORMULA.test(v!) ? `'${v}` : v]),
-  ) as Record<string, string>;
 
 const TALANGIN_COMMODITIES = ['coffee', 'cocoa', 'rice', 'corn', 'fishery', 'other'] as const;
 const TALANGIN_COMMODITY_LABELS: Record<(typeof TALANGIN_COMMODITIES)[number], string> = {
@@ -27,8 +17,6 @@ const TALANGIN_COMMODITY_LABELS: Record<(typeof TALANGIN_COMMODITIES)[number], s
   fishery: 'Fishery products',
   other: 'Other',
 };
-/** Share of the buyer's purchase order that PasarMIKRO can pay the supplier upfront (Talangin). */
-export const TALANGIN_ADVANCE_SHARE = 0.75;
 
 const INSURANCE_ROLES = ['insurer', 'programme', 'agribusiness', 'other'] as const;
 const INSURANCE_ROLE_LABELS: Record<(typeof INSURANCE_ROLES)[number], string> = {
@@ -38,11 +26,15 @@ const INSURANCE_ROLE_LABELS: Record<(typeof INSURANCE_ROLES)[number], string> = 
   other: 'Other',
 };
 
-/** Contact page, EUDR program, Talangin quote and embedded insurance forms. Each saves to its table in the Base. */
+/** Contact form topics. Partnership/sales becomes a lead in the CRM; the others wait in its inbox for the team. */
+export const CONTACT_TOPICS = ['sales', 'careers', 'media', 'support', 'other'] as const;
+
+/** Contact page, EUDR program, Talangin quote and embedded insurance forms, all sent to the CRM. */
 export const contactSchema = z.discriminatedUnion('source', [
   z.object({
     source: z.literal('contact'),
     locale: z.enum(locales as [Locale, ...Locale[]]),
+    topic: z.enum(CONTACT_TOPICS),
     name: text(120).min(1),
     email: z.email().max(200),
     company: optional(200),
@@ -59,7 +51,7 @@ export const contactSchema = z.discriminatedUnion('source', [
     commodity: z.enum(['coffee', 'cocoa', 'both']),
     role: z.enum(['exporter', 'cooperative', 'processor', 'eu-buyer']),
   }),
-  // Talangin quote (/talangin/). Saved to the Contact table; a WhatsApp number or an email is enough.
+  // Talangin quote (/talangin/). A lead in the CRM; a WhatsApp number or an email is enough.
   z
     .object({
       source: z.literal('talangin'),
@@ -73,7 +65,7 @@ export const contactSchema = z.discriminatedUnion('source', [
       term: z.coerce.number().int().min(3).max(45),
     })
     .refine((v) => v.email || v.phone, { message: 'email or phone', path: ['phone'] }),
-  // Embedded insurance enquiry (/embedded-insurance/). Saved to the Contact table; a WhatsApp number or an email is enough.
+  // Embedded insurance enquiry (/embedded-insurance/). A lead in the CRM; a WhatsApp number or an email is enough.
   z
     .object({
       source: z.literal('insurance'),
@@ -90,37 +82,29 @@ export const contactSchema = z.discriminatedUnion('source', [
 
 export type ContactInput = z.infer<typeof contactSchema>;
 
-/** Table and row for a contact or EUDR submission. Select answers use the English labels, the Base's option names. */
-export function contactRecord(input: ContactInput) {
-  const common = { Name: input.name, Email: input.email, Phone: input.phone, Language: t(input.locale).langName };
-  if (input.source === 'contact') {
-    return { table: 'contact' as const, fields: row({ ...common, Company: input.company, Message: input.message }) };
+/**
+ * What the CRM gets for a contact, EUDR, Talangin or insurance submission (api-rs/src/website.rs). Choices go as
+ * their English labels, which is what the team reads in the CRM. `page`: the page the form was on.
+ */
+export function contactPayload(input: ContactInput, id: string, page: string): CrmPayload {
+  const common = { id, form: input.source, locale: input.locale, page, name: input.name, email: input.email, phone: input.phone, company: input.company };
+  switch (input.source) {
+    case 'contact':
+      return { ...common, topic: input.topic, message: input.message };
+    case 'insurance':
+      return { ...common, role: INSURANCE_ROLE_LABELS[input.role], message: input.message };
+    case 'talangin':
+      return {
+        ...common,
+        commodity: TALANGIN_COMMODITY_LABELS[input.commodity],
+        poValue: Number(input.po.replace(/\D/g, '')),
+        termDays: input.term,
+      };
+    case 'eudr': {
+      const en = t('en').form;
+      return { ...common, commodity: en.commodities[input.commodity], role: en.roles[input.role] };
+    }
   }
-  if (input.source === 'insurance') {
-    const message = [
-      'Embedded insurance enquiry (www.pasarmikro.id/embedded-insurance/)',
-      `Role: ${INSURANCE_ROLE_LABELS[input.role]}`,
-      input.message && `Interest: ${input.message}`,
-    ]
-      .filter(Boolean)
-      .join('\n');
-    return { table: 'contact' as const, fields: row({ ...common, Email: input.email, Company: input.company, Message: message }) };
-  }
-  if (input.source === 'talangin') {
-    const po = Number(input.po.replace(/\D/g, ''));
-    const rp = (n: number) => `Rp ${n.toLocaleString('id-ID')}`;
-    const message = [
-      'Talangin quote request (www.pasarmikro.id/talangin/)',
-      `Buyer PO value: ${rp(po)}`,
-      `Commodity: ${TALANGIN_COMMODITY_LABELS[input.commodity]}`,
-      `Buyer payment term: ${input.term} days`,
-      `Paid upfront to supplier (up to 75% of PO): ${rp(Math.floor(po * TALANGIN_ADVANCE_SHARE))}`,
-    ].join('\n');
-    return { table: 'contact' as const, fields: row({ ...common, Email: input.email, Company: input.company, Message: message }) };
-  }
-  const en = t('en').form;
-  const fields = row({ ...common, Company: input.company, Commodity: en.commodities[input.commodity], Role: en.roles[input.role] });
-  return { table: 'eudr' as const, fields };
 }
 
 /** Job application form (/career/<slug>/). The CV arrives as a file and is checked by `isValidCv`. */
@@ -134,16 +118,20 @@ export const applySchema = z.object({
   message: optional(5000),
 });
 
-export function applicationRecord(app: z.infer<typeof applySchema>, roleTitle: string) {
-  return row({
-    Name: app.name,
-    Role: roleTitle,
-    Email: app.email,
-    Phone: app.phone,
-    LinkedIn: app.linkedinUrl,
-    'Cover note': app.message,
-    Language: t(app.locale).langName,
-  });
+/** What the CRM gets for a job application; the CV goes alongside (crm.ts adds its name and SHA-256). */
+export function applicationPayload(app: z.infer<typeof applySchema>, id: string, page: string): CrmPayload {
+  return {
+    id,
+    form: 'application',
+    locale: app.locale,
+    page,
+    jobSlug: app.roleSlug,
+    name: app.name,
+    email: app.email,
+    phone: app.phone,
+    linkedin: app.linkedinUrl,
+    message: app.message,
+  };
 }
 
 // The team opens these files, so only document types are accepted. Keep in step with the form's `accept`.

@@ -9,7 +9,6 @@ Read this file first, then the `_RULES.md` of the content type you are working o
 | `slides/` | Homepage hero slider | `/` | [slides/_RULES.md](slides/_RULES.md) |
 | `posts/` | Case studies, insights, platform news | `/case-studies/`, `/insights/` | [posts/_RULES.md](posts/_RULES.md) |
 | `faq/` | Frequently asked questions | `/faq/` | [faq/_RULES.md](faq/_RULES.md) |
-| `careers/` | Open roles | `/career/` | [careers/_RULES.md](careers/_RULES.md) |
 | `life/` | Team events and field visits | `/life-at-pasarmikro/` | [life/_RULES.md](life/_RULES.md) |
 | `team/` | Team members | `/team/` | [team/_RULES.md](team/_RULES.md) |
 | `testimonials/` | Customer quotes | Homepage | [testimonials/_RULES.md](testimonials/_RULES.md) |
